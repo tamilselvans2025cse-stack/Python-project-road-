@@ -1,0 +1,2001 @@
+state,road_type,condition,accident_count,maintenance_frequency,date,year,severity_index
+West Bengal,State Highway,Good,2,3,2019-08-17,2019,2.11
+West Bengal,District Road,Poor,12,1,2018-07-04,2018,8.25
+West Bengal,State Highway,Poor,10,1,2018-10-28,2018,8.54
+Andhra Pradesh,Rural Road,Good,7,3,2021-01-06,2021,6.87
+Karnataka,Rural Road,Very Poor,20,0,2019-07-10,2019,3.53
+Tamil Nadu,District Road,Fair,7,2,2022-03-18,2022,5.15
+Maharashtra,Rural Road,Fair,10,2,2020-10-12,2020,4.34
+West Bengal,National Highway,Very Poor,18,0,2022-04-09,2022,1.32
+Kerala,Rural Road,Excellent,2,4,2022-12-06,2022,1.16
+West Bengal,State Highway,Excellent,2,4,2021-11-17,2021,6.41
+Andhra Pradesh,State Highway,Poor,14,1,2019-02-15,2019,9.66
+West Bengal,National Highway,Poor,15,1,2019-09-14,2019,9.48
+West Bengal,State Highway,Poor,14,1,2018-10-28,2018,9.25
+Uttar Pradesh,Rural Road,Poor,13,1,2019-10-11,2019,1.35
+Maharashtra,District Road,Very Poor,15,0,2022-07-10,2022,5.25
+Tamil Nadu,District Road,Good,5,3,2021-10-03,2021,7.12
+Karnataka,National Highway,Excellent,1,4,2019-08-19,2019,9.72
+Andhra Pradesh,National Highway,Poor,13,1,2020-06-28,2020,5.44
+Kerala,National Highway,Very Poor,15,0,2020-10-31,2020,3.7
+Tamil Nadu,Rural Road,Excellent,4,4,2021-06-05,2021,7.6
+West Bengal,State Highway,Fair,8,2,2020-05-25,2020,4.88
+Uttar Pradesh,National Highway,Good,7,3,2022-07-14,2022,3.77
+Rajasthan,State Highway,Poor,13,1,2020-07-26,2020,8.97
+Maharashtra,District Road,Very Poor,19,0,2022-11-01,2022,8.83
+Maharashtra,District Road,Excellent,6,4,2018-01-06,2018,3.19
+Kerala,District Road,Excellent,6,4,2020-09-23,2020,1.5
+Andhra Pradesh,District Road,Very Poor,18,0,2022-06-13,2022,8.19
+Gujarat,National Highway,Poor,10,1,2022-07-25,2022,3.76
+West Bengal,State Highway,Good,5,3,2022-07-29,2022,2.9
+Uttar Pradesh,State Highway,Fair,10,2,2019-03-27,2019,6.01
+Kerala,State Highway,Poor,11,1,2018-12-11,2018,1.94
+Andhra Pradesh,District Road,Poor,12,1,2021-11-26,2021,6.48
+Uttar Pradesh,District Road,Very Poor,16,0,2022-04-20,2022,5.94
+Kerala,Rural Road,Fair,10,2,2022-12-06,2022,7.33
+Uttar Pradesh,District Road,Poor,14,1,2021-03-12,2021,1.9
+Maharashtra,National Highway,Very Poor,17,0,2021-08-08,2021,3.02
+Tamil Nadu,National Highway,Good,5,3,2022-03-20,2022,6.11
+Andhra Pradesh,National Highway,Excellent,1,4,2022-08-27,2022,2.02
+Karnataka,State Highway,Fair,7,2,2020-11-05,2020,5.5
+Rajasthan,National Highway,Very Poor,16,0,2021-07-04,2021,4.06
+West Bengal,District Road,Excellent,2,4,2022-07-17,2022,1.83
+Maharashtra,State Highway,Poor,12,1,2019-11-14,2019,5.93
+Gujarat,District Road,Good,2,3,2020-05-09,2020,5.73
+West Bengal,State Highway,Poor,13,1,2019-04-09,2019,3.42
+Kerala,District Road,Very Poor,17,0,2021-05-04,2021,4.94
+Karnataka,District Road,Good,7,3,2019-04-23,2019,5.92
+Kerala,National Highway,Good,2,3,2018-08-31,2018,8.28
+Karnataka,District Road,Fair,9,2,2020-02-25,2020,7.96
+Karnataka,District Road,Very Poor,16,0,2018-11-21,2018,5.64
+Rajasthan,National Highway,Very Poor,20,0,2019-12-16,2019,4.34
+Kerala,State Highway,Poor,12,1,2021-09-11,2021,6.56
+Andhra Pradesh,Rural Road,Poor,12,1,2021-08-22,2021,8.71
+Kerala,State Highway,Excellent,3,4,2018-03-27,2018,7.48
+West Bengal,State Highway,Fair,5,2,2019-04-12,2019,3.33
+Andhra Pradesh,District Road,Poor,15,1,2019-06-15,2019,7.31
+Gujarat,District Road,Excellent,1,4,2022-09-07,2022,2.05
+Uttar Pradesh,National Highway,Fair,7,2,2019-01-13,2019,2.38
+Tamil Nadu,State Highway,Poor,14,1,2019-02-09,2019,3.56
+Maharashtra,Rural Road,Fair,9,2,2022-08-21,2022,3.63
+Uttar Pradesh,State Highway,Poor,11,1,2019-09-18,2019,2.47
+Tamil Nadu,Rural Road,Fair,5,2,2020-01-28,2020,4.8
+Karnataka,District Road,Good,6,3,2020-01-11,2020,1.93
+Kerala,State Highway,Poor,11,1,2019-06-27,2019,7.86
+Madhya Pradesh,Rural Road,Poor,15,1,2022-09-10,2022,7.25
+Gujarat,State Highway,Good,5,3,2019-06-18,2019,2.74
+Andhra Pradesh,National Highway,Very Poor,20,0,2022-10-05,2022,5.14
+Kerala,District Road,Excellent,3,4,2022-08-15,2022,9.79
+Andhra Pradesh,National Highway,Poor,14,1,2022-08-26,2022,7.3
+Gujarat,State Highway,Very Poor,16,0,2021-12-10,2021,6.32
+Uttar Pradesh,National Highway,Excellent,6,4,2019-04-28,2019,8.17
+Andhra Pradesh,District Road,Excellent,3,4,2021-11-04,2021,1.2
+Andhra Pradesh,National Highway,Good,6,3,2020-10-19,2020,2.98
+Rajasthan,State Highway,Excellent,2,4,2020-06-09,2020,6.74
+Rajasthan,Rural Road,Very Poor,16,0,2022-04-24,2022,4.03
+Madhya Pradesh,State Highway,Fair,5,2,2020-10-31,2020,1.04
+Madhya Pradesh,District Road,Good,2,3,2019-11-17,2019,7.08
+Gujarat,Rural Road,Poor,10,1,2018-05-19,2018,7.57
+West Bengal,State Highway,Excellent,2,4,2021-04-12,2021,8.96
+Tamil Nadu,Rural Road,Fair,10,2,2021-10-29,2021,6.83
+Uttar Pradesh,Rural Road,Excellent,6,4,2022-10-08,2022,3.95
+Uttar Pradesh,District Road,Excellent,3,4,2020-04-13,2020,8.39
+Tamil Nadu,National Highway,Fair,8,2,2020-02-21,2020,8.11
+Gujarat,District Road,Poor,12,1,2020-04-05,2020,4.26
+Uttar Pradesh,District Road,Fair,6,2,2020-10-14,2020,9.16
+Maharashtra,State Highway,Very Poor,20,0,2022-08-19,2022,5.67
+Tamil Nadu,State Highway,Fair,10,2,2022-08-08,2022,6.23
+West Bengal,National Highway,Good,7,3,2021-11-21,2021,7.71
+Karnataka,Rural Road,Poor,12,1,2022-07-15,2022,4.78
+Maharashtra,Rural Road,Fair,7,2,2021-01-18,2021,7.28
+Gujarat,State Highway,Good,4,3,2018-09-28,2018,5.52
+Tamil Nadu,Rural Road,Excellent,3,4,2018-09-27,2018,2.36
+Kerala,Rural Road,Fair,8,2,2020-05-27,2020,3.25
+Rajasthan,District Road,Very Poor,16,0,2020-01-31,2020,9.09
+Karnataka,State Highway,Good,5,3,2021-11-28,2021,2.14
+Rajasthan,District Road,Very Poor,18,0,2020-02-09,2020,7.29
+Tamil Nadu,District Road,Poor,13,1,2021-09-07,2021,9.06
+Gujarat,District Road,Good,2,3,2021-01-01,2021,7.72
+Kerala,State Highway,Very Poor,15,0,2022-08-06,2022,4.54
+Maharashtra,Rural Road,Excellent,1,4,2022-08-06,2022,3.18
+West Bengal,State Highway,Poor,15,1,2022-06-05,2022,2.13
+West Bengal,District Road,Fair,6,2,2021-04-26,2021,3.02
+Andhra Pradesh,Rural Road,Excellent,5,4,2022-12-03,2022,3.59
+Uttar Pradesh,State Highway,Good,3,3,2020-05-10,2020,8.93
+West Bengal,State Highway,Good,4,3,2022-03-16,2022,4.19
+West Bengal,National Highway,Fair,9,2,2019-04-08,2019,7.79
+Karnataka,Rural Road,Very Poor,18,0,2019-08-08,2019,2.55
+West Bengal,National Highway,Fair,8,2,2020-03-06,2020,9.93
+Tamil Nadu,National Highway,Excellent,3,4,2022-01-15,2022,1.11
+Uttar Pradesh,Rural Road,Fair,6,2,2019-08-24,2019,2.24
+Uttar Pradesh,Rural Road,Good,3,3,2019-02-16,2019,1.06
+Kerala,Rural Road,Excellent,3,4,2018-12-27,2018,9.62
+West Bengal,State Highway,Very Poor,19,0,2022-08-14,2022,7.36
+Tamil Nadu,Rural Road,Excellent,6,4,2019-04-24,2019,6.64
+Maharashtra,Rural Road,Fair,9,2,2019-02-25,2019,9.53
+West Bengal,National Highway,Good,7,3,2019-12-07,2019,6.47
+Andhra Pradesh,National Highway,Excellent,6,4,2019-03-11,2019,4.47
+Andhra Pradesh,Rural Road,Very Poor,18,0,2018-05-03,2018,9.24
+Rajasthan,National Highway,Poor,13,1,2021-08-03,2021,5.93
+Gujarat,District Road,Fair,10,2,2019-08-27,2019,4.87
+Andhra Pradesh,Rural Road,Poor,14,1,2021-07-01,2021,7.2
+Madhya Pradesh,District Road,Good,4,3,2019-12-22,2019,7.44
+Gujarat,National Highway,Very Poor,18,0,2021-02-10,2021,2.66
+Maharashtra,National Highway,Excellent,3,4,2019-01-22,2019,3.42
+Madhya Pradesh,District Road,Excellent,2,4,2018-06-06,2018,7.45
+Karnataka,State Highway,Very Poor,16,0,2019-06-24,2019,7.97
+Maharashtra,National Highway,Excellent,5,4,2019-06-23,2019,8.17
+Tamil Nadu,National Highway,Fair,10,2,2018-01-02,2018,9.92
+Gujarat,National Highway,Fair,5,2,2019-12-28,2019,9.31
+Rajasthan,Rural Road,Poor,12,1,2022-04-21,2022,8.35
+Karnataka,National Highway,Very Poor,17,0,2022-07-09,2022,9.96
+Kerala,District Road,Excellent,2,4,2018-09-20,2018,3.83
+Tamil Nadu,Rural Road,Very Poor,16,0,2022-11-10,2022,2.46
+Maharashtra,Rural Road,Fair,6,2,2021-11-14,2021,5.69
+Kerala,Rural Road,Excellent,6,4,2022-12-31,2022,6.57
+West Bengal,District Road,Excellent,1,4,2018-05-16,2018,3.53
+Tamil Nadu,National Highway,Good,3,3,2021-03-09,2021,3.26
+Rajasthan,District Road,Fair,5,2,2018-09-18,2018,7.95
+Gujarat,Rural Road,Excellent,3,4,2018-07-14,2018,6.83
+Karnataka,National Highway,Poor,10,1,2019-09-24,2019,6.75
+Uttar Pradesh,Rural Road,Good,3,3,2019-01-06,2019,4.42
+West Bengal,National Highway,Fair,5,2,2021-01-16,2021,2.34
+Karnataka,National Highway,Fair,10,2,2019-07-15,2019,2.16
+West Bengal,National Highway,Fair,5,2,2020-09-07,2020,2.28
+Andhra Pradesh,National Highway,Fair,9,2,2018-06-30,2018,1.14
+Tamil Nadu,Rural Road,Excellent,4,4,2018-08-23,2018,4.46
+Madhya Pradesh,National Highway,Very Poor,19,0,2022-02-16,2022,6.51
+Kerala,District Road,Very Poor,16,0,2019-06-23,2019,9.24
+Karnataka,District Road,Very Poor,19,0,2022-02-15,2022,9.07
+Tamil Nadu,District Road,Poor,13,1,2021-12-25,2021,4.68
+Kerala,Rural Road,Good,2,3,2022-09-11,2022,8.88
+Tamil Nadu,National Highway,Very Poor,18,0,2022-11-19,2022,7.62
+West Bengal,National Highway,Fair,5,2,2021-09-26,2021,8.94
+Kerala,District Road,Very Poor,16,0,2019-08-23,2019,3.71
+Rajasthan,State Highway,Very Poor,17,0,2021-11-18,2021,6.52
+Gujarat,Rural Road,Fair,5,2,2022-10-15,2022,8.98
+Maharashtra,State Highway,Poor,15,1,2021-12-08,2021,2.01
+West Bengal,National Highway,Very Poor,20,0,2020-04-11,2020,8.82
+Tamil Nadu,National Highway,Excellent,3,4,2019-05-24,2019,4.78
+Gujarat,District Road,Poor,13,1,2021-09-26,2021,6.64
+Karnataka,District Road,Poor,12,1,2022-03-09,2022,1.01
+Maharashtra,Rural Road,Excellent,5,4,2022-10-28,2022,9.78
+Karnataka,State Highway,Poor,12,1,2020-05-31,2020,5.04
+Maharashtra,State Highway,Very Poor,15,0,2019-11-11,2019,6.45
+Kerala,State Highway,Very Poor,16,0,2020-06-22,2020,3.85
+Uttar Pradesh,District Road,Poor,14,1,2022-09-18,2022,6.01
+Kerala,Rural Road,Excellent,4,4,2021-04-20,2021,3.11
+Gujarat,State Highway,Very Poor,17,0,2020-11-04,2020,7.08
+Maharashtra,State Highway,Very Poor,20,0,2018-07-03,2018,9.49
+Madhya Pradesh,National Highway,Very Poor,20,0,2020-04-06,2020,3.7
+Tamil Nadu,National Highway,Fair,10,2,2020-09-04,2020,8.4
+Kerala,National Highway,Poor,12,1,2019-06-23,2019,8.82
+Rajasthan,National Highway,Poor,11,1,2019-03-14,2019,2.22
+Uttar Pradesh,District Road,Very Poor,20,0,2021-06-05,2021,1.93
+Gujarat,National Highway,Very Poor,20,0,2021-06-26,2021,1.54
+Andhra Pradesh,National Highway,Fair,10,2,2022-06-01,2022,5.77
+Andhra Pradesh,State Highway,Fair,6,2,2018-03-13,2018,7.6
+Tamil Nadu,State Highway,Fair,10,2,2022-10-05,2022,8.91
+Gujarat,National Highway,Good,3,3,2021-12-21,2021,4.43
+Andhra Pradesh,District Road,Fair,6,2,2020-08-28,2020,4.28
+Gujarat,State Highway,Very Poor,17,0,2020-06-23,2020,6.07
+Karnataka,District Road,Excellent,5,4,2018-07-01,2018,3.43
+West Bengal,District Road,Excellent,6,4,2021-10-31,2021,9.09
+Karnataka,Rural Road,Very Poor,16,0,2019-03-26,2019,9.67
+Karnataka,District Road,Very Poor,16,0,2021-10-06,2021,3.89
+Karnataka,Rural Road,Fair,5,2,2022-04-20,2022,1.83
+Tamil Nadu,National Highway,Poor,12,1,2020-05-09,2020,4.76
+Tamil Nadu,State Highway,Fair,6,2,2019-11-18,2019,5.41
+Gujarat,State Highway,Poor,15,1,2019-05-28,2019,4.2
+Kerala,State Highway,Excellent,6,4,2020-08-29,2020,8.71
+Karnataka,District Road,Excellent,4,4,2018-05-28,2018,6.51
+Karnataka,Rural Road,Good,3,3,2018-01-03,2018,5.58
+Karnataka,National Highway,Poor,14,1,2022-10-21,2022,4.44
+Uttar Pradesh,Rural Road,Excellent,2,4,2022-12-16,2022,3.47
+Uttar Pradesh,District Road,Good,6,3,2021-11-30,2021,9.0
+Uttar Pradesh,District Road,Very Poor,20,0,2018-04-19,2018,2.21
+Kerala,Rural Road,Good,4,3,2019-03-03,2019,6.15
+Gujarat,Rural Road,Very Poor,18,0,2021-06-08,2021,6.19
+Madhya Pradesh,District Road,Excellent,6,4,2021-08-20,2021,1.4
+Gujarat,Rural Road,Very Poor,16,0,2021-02-17,2021,7.2
+Tamil Nadu,Rural Road,Poor,12,1,2021-06-05,2021,1.89
+West Bengal,National Highway,Good,3,3,2018-05-05,2018,8.56
+Gujarat,State Highway,Good,3,3,2020-09-09,2020,5.46
+Maharashtra,State Highway,Very Poor,20,0,2022-11-04,2022,3.81
+Andhra Pradesh,Rural Road,Fair,6,2,2022-09-29,2022,9.24
+Gujarat,National Highway,Very Poor,18,0,2018-02-05,2018,8.63
+West Bengal,District Road,Fair,8,2,2018-02-14,2018,5.72
+Kerala,District Road,Excellent,3,4,2019-09-13,2019,7.6
+Karnataka,National Highway,Very Poor,15,0,2019-01-04,2019,6.84
+Uttar Pradesh,State Highway,Good,4,3,2018-07-05,2018,2.7
+West Bengal,District Road,Excellent,3,4,2020-08-19,2020,2.74
+Tamil Nadu,District Road,Fair,10,2,2021-01-03,2021,4.81
+Maharashtra,Rural Road,Good,5,3,2018-08-09,2018,5.37
+Tamil Nadu,State Highway,Fair,10,2,2019-12-23,2019,3.79
+Kerala,National Highway,Good,7,3,2018-12-06,2018,9.96
+Kerala,State Highway,Poor,10,1,2019-03-02,2019,7.2
+Rajasthan,National Highway,Very Poor,17,0,2020-07-28,2020,5.03
+Maharashtra,Rural Road,Good,3,3,2022-01-29,2022,5.49
+Uttar Pradesh,National Highway,Excellent,6,4,2022-02-24,2022,7.63
+Tamil Nadu,Rural Road,Good,4,3,2020-03-23,2020,4.52
+Rajasthan,State Highway,Fair,8,2,2021-06-27,2021,3.48
+Madhya Pradesh,State Highway,Good,2,3,2022-11-08,2022,8.2
+Kerala,State Highway,Very Poor,19,0,2018-06-05,2018,6.46
+Karnataka,Rural Road,Poor,11,1,2021-12-05,2021,2.29
+Andhra Pradesh,District Road,Poor,11,1,2022-05-08,2022,1.14
+Uttar Pradesh,District Road,Fair,10,2,2018-01-20,2018,5.67
+West Bengal,Rural Road,Very Poor,17,0,2022-04-10,2022,6.67
+Gujarat,State Highway,Excellent,5,4,2021-10-24,2021,4.67
+Karnataka,National Highway,Good,7,3,2021-08-22,2021,6.95
+Andhra Pradesh,District Road,Good,6,3,2019-04-23,2019,9.52
+Madhya Pradesh,National Highway,Poor,10,1,2020-10-31,2020,1.45
+Tamil Nadu,State Highway,Excellent,3,4,2019-07-17,2019,8.86
+Madhya Pradesh,District Road,Good,4,3,2022-09-20,2022,9.45
+Andhra Pradesh,State Highway,Poor,10,1,2019-11-10,2019,1.2
+Karnataka,Rural Road,Poor,12,1,2022-05-08,2022,3.02
+West Bengal,State Highway,Poor,15,1,2019-04-05,2019,2.3
+Kerala,Rural Road,Fair,8,2,2018-07-27,2018,7.23
+Kerala,National Highway,Poor,12,1,2019-06-29,2019,6.08
+Uttar Pradesh,District Road,Fair,10,2,2019-04-27,2019,8.37
+Gujarat,State Highway,Excellent,5,4,2021-09-30,2021,6.82
+Uttar Pradesh,District Road,Poor,10,1,2021-10-19,2021,5.61
+Uttar Pradesh,Rural Road,Excellent,5,4,2018-01-11,2018,5.42
+Maharashtra,Rural Road,Excellent,4,4,2021-06-29,2021,9.4
+Madhya Pradesh,National Highway,Very Poor,16,0,2018-12-06,2018,6.45
+Tamil Nadu,State Highway,Poor,14,1,2019-09-01,2019,7.82
+Andhra Pradesh,State Highway,Very Poor,16,0,2021-05-08,2021,2.89
+Tamil Nadu,National Highway,Good,4,3,2022-12-05,2022,4.85
+West Bengal,Rural Road,Excellent,4,4,2019-06-29,2019,4.7
+Uttar Pradesh,National Highway,Poor,11,1,2018-12-25,2018,5.6
+Uttar Pradesh,District Road,Excellent,2,4,2020-04-01,2020,9.68
+Uttar Pradesh,National Highway,Good,7,3,2019-11-04,2019,9.54
+Madhya Pradesh,Rural Road,Poor,14,1,2019-04-12,2019,6.23
+Kerala,State Highway,Good,7,3,2021-08-07,2021,2.58
+Gujarat,District Road,Fair,8,2,2022-03-30,2022,2.65
+Maharashtra,Rural Road,Poor,13,1,2021-10-10,2021,7.08
+Andhra Pradesh,National Highway,Fair,6,2,2022-01-03,2022,5.41
+Uttar Pradesh,State Highway,Very Poor,16,0,2020-02-09,2020,5.53
+Karnataka,National Highway,Good,2,3,2020-04-12,2020,5.88
+Uttar Pradesh,State Highway,Excellent,2,4,2020-07-30,2020,1.97
+Rajasthan,District Road,Poor,12,1,2020-12-27,2020,9.76
+Tamil Nadu,National Highway,Very Poor,19,0,2019-07-01,2019,3.54
+West Bengal,State Highway,Very Poor,20,0,2021-05-10,2021,1.47
+Karnataka,District Road,Fair,8,2,2021-11-24,2021,6.56
+Uttar Pradesh,National Highway,Excellent,2,4,2022-12-03,2022,9.06
+Maharashtra,National Highway,Very Poor,15,0,2021-03-23,2021,2.78
+Tamil Nadu,Rural Road,Fair,6,2,2019-05-15,2019,1.81
+Rajasthan,Rural Road,Good,2,3,2020-05-22,2020,7.75
+Rajasthan,State Highway,Poor,13,1,2018-03-06,2018,2.27
+Tamil Nadu,District Road,Fair,10,2,2022-03-09,2022,3.02
+West Bengal,National Highway,Good,3,3,2018-05-24,2018,8.5
+West Bengal,Rural Road,Poor,13,1,2021-02-18,2021,4.62
+Karnataka,National Highway,Good,5,3,2021-12-03,2021,8.26
+Uttar Pradesh,District Road,Fair,9,2,2021-08-11,2021,6.32
+Tamil Nadu,National Highway,Excellent,3,4,2019-02-09,2019,4.38
+Gujarat,Rural Road,Very Poor,17,0,2018-12-17,2018,1.35
+Kerala,Rural Road,Poor,13,1,2022-07-01,2022,8.93
+Andhra Pradesh,Rural Road,Fair,7,2,2022-09-08,2022,2.84
+Uttar Pradesh,District Road,Poor,11,1,2019-07-09,2019,7.72
+Tamil Nadu,National Highway,Poor,10,1,2020-01-05,2020,7.7
+Kerala,District Road,Very Poor,20,0,2020-09-04,2020,1.11
+Tamil Nadu,District Road,Fair,9,2,2018-03-26,2018,1.22
+Maharashtra,District Road,Excellent,1,4,2019-06-03,2019,1.07
+West Bengal,State Highway,Good,3,3,2019-10-26,2019,3.31
+Maharashtra,State Highway,Excellent,1,4,2020-09-03,2020,2.78
+Kerala,National Highway,Fair,9,2,2022-04-26,2022,5.4
+Kerala,National Highway,Excellent,4,4,2020-01-09,2020,7.6
+Rajasthan,District Road,Very Poor,18,0,2018-02-14,2018,5.43
+Karnataka,National Highway,Excellent,2,4,2018-02-11,2018,9.91
+Kerala,National Highway,Excellent,2,4,2022-03-30,2022,2.71
+Karnataka,District Road,Good,2,3,2022-06-19,2022,2.8
+Tamil Nadu,National Highway,Fair,7,2,2022-06-30,2022,8.1
+Maharashtra,District Road,Very Poor,15,0,2018-03-31,2018,1.94
+Rajasthan,National Highway,Good,7,3,2020-12-28,2020,3.4
+Kerala,Rural Road,Excellent,4,4,2019-12-31,2019,5.88
+Uttar Pradesh,District Road,Excellent,6,4,2020-05-10,2020,4.09
+West Bengal,State Highway,Good,7,3,2019-03-01,2019,4.26
+Rajasthan,State Highway,Good,7,3,2020-09-13,2020,5.13
+Uttar Pradesh,District Road,Very Poor,17,0,2021-08-17,2021,2.5
+Uttar Pradesh,Rural Road,Good,3,3,2018-11-16,2018,5.51
+Rajasthan,Rural Road,Fair,6,2,2021-01-12,2021,3.86
+Madhya Pradesh,State Highway,Poor,15,1,2020-01-27,2020,4.9
+Madhya Pradesh,State Highway,Excellent,4,4,2022-12-01,2022,7.03
+Maharashtra,National Highway,Very Poor,15,0,2021-07-22,2021,6.33
+Karnataka,National Highway,Very Poor,20,0,2018-05-16,2018,4.45
+West Bengal,Rural Road,Excellent,2,4,2020-01-10,2020,1.02
+Andhra Pradesh,District Road,Very Poor,18,0,2021-10-08,2021,3.73
+Gujarat,Rural Road,Fair,9,2,2022-10-26,2022,8.11
+Gujarat,Rural Road,Poor,10,1,2019-07-23,2019,2.9
+Kerala,District Road,Excellent,6,4,2019-11-08,2019,2.6
+Karnataka,State Highway,Good,6,3,2022-04-23,2022,8.94
+Tamil Nadu,District Road,Good,2,3,2019-06-02,2019,3.91
+Tamil Nadu,Rural Road,Excellent,6,4,2018-02-03,2018,4.25
+Karnataka,National Highway,Excellent,2,4,2020-09-05,2020,4.96
+Madhya Pradesh,District Road,Fair,6,2,2019-01-31,2019,4.36
+Gujarat,Rural Road,Excellent,2,4,2020-05-27,2020,1.95
+Kerala,District Road,Excellent,1,4,2018-09-22,2018,2.18
+Madhya Pradesh,State Highway,Fair,8,2,2018-01-10,2018,4.16
+Andhra Pradesh,District Road,Very Poor,18,0,2020-10-25,2020,2.84
+Madhya Pradesh,State Highway,Poor,14,1,2021-07-23,2021,9.28
+Kerala,National Highway,Good,3,3,2020-11-04,2020,7.9
+Karnataka,District Road,Good,3,3,2020-12-11,2020,7.89
+Andhra Pradesh,National Highway,Very Poor,16,0,2018-10-30,2018,1.17
+Andhra Pradesh,National Highway,Good,4,3,2019-06-08,2019,7.56
+Andhra Pradesh,State Highway,Fair,5,2,2019-12-10,2019,5.79
+Kerala,National Highway,Fair,6,2,2018-02-27,2018,2.05
+Tamil Nadu,National Highway,Very Poor,17,0,2020-10-08,2020,2.51
+Andhra Pradesh,District Road,Very Poor,18,0,2020-02-10,2020,1.63
+Gujarat,Rural Road,Good,6,3,2018-10-19,2018,3.79
+Tamil Nadu,District Road,Excellent,3,4,2022-04-07,2022,3.6
+Rajasthan,National Highway,Very Poor,20,0,2022-07-04,2022,9.63
+Gujarat,Rural Road,Poor,11,1,2019-09-11,2019,4.27
+Andhra Pradesh,District Road,Poor,12,1,2018-02-27,2018,1.62
+Maharashtra,Rural Road,Very Poor,15,0,2019-01-21,2019,4.75
+Kerala,Rural Road,Good,6,3,2020-07-19,2020,2.81
+Maharashtra,District Road,Good,3,3,2019-06-30,2019,6.32
+West Bengal,National Highway,Very Poor,15,0,2018-03-11,2018,5.82
+Tamil Nadu,National Highway,Fair,10,2,2019-12-22,2019,9.08
+Karnataka,National Highway,Very Poor,16,0,2022-01-05,2022,2.33
+Uttar Pradesh,National Highway,Very Poor,18,0,2018-09-01,2018,1.12
+Andhra Pradesh,District Road,Excellent,4,4,2020-06-11,2020,8.41
+Madhya Pradesh,National Highway,Very Poor,16,0,2020-04-26,2020,6.08
+Kerala,State Highway,Very Poor,15,0,2018-02-26,2018,2.04
+Madhya Pradesh,Rural Road,Fair,8,2,2020-05-14,2020,9.99
+Kerala,District Road,Fair,9,2,2022-03-04,2022,3.22
+Gujarat,Rural Road,Excellent,6,4,2019-03-02,2019,4.49
+Tamil Nadu,Rural Road,Very Poor,17,0,2019-03-27,2019,1.79
+West Bengal,National Highway,Good,4,3,2018-11-08,2018,2.76
+Karnataka,Rural Road,Excellent,1,4,2021-10-11,2021,9.05
+Rajasthan,District Road,Excellent,6,4,2019-10-26,2019,7.31
+Madhya Pradesh,District Road,Fair,9,2,2020-05-10,2020,8.0
+Rajasthan,Rural Road,Very Poor,20,0,2020-09-05,2020,7.83
+Uttar Pradesh,National Highway,Poor,10,1,2020-01-28,2020,9.61
+Madhya Pradesh,State Highway,Very Poor,15,0,2022-03-10,2022,2.32
+Karnataka,Rural Road,Excellent,1,4,2020-11-29,2020,1.14
+Uttar Pradesh,National Highway,Poor,15,1,2018-05-19,2018,5.18
+Maharashtra,State Highway,Fair,7,2,2022-10-30,2022,3.6
+Kerala,District Road,Excellent,6,4,2018-06-24,2018,1.02
+Madhya Pradesh,National Highway,Very Poor,20,0,2020-12-14,2020,5.72
+Kerala,National Highway,Very Poor,16,0,2021-11-21,2021,9.37
+Gujarat,Rural Road,Excellent,4,4,2020-01-21,2020,8.57
+Rajasthan,Rural Road,Good,2,3,2021-07-26,2021,8.15
+Gujarat,State Highway,Good,2,3,2020-02-20,2020,8.39
+Madhya Pradesh,District Road,Good,6,3,2022-07-04,2022,5.89
+Kerala,District Road,Excellent,1,4,2022-09-07,2022,1.94
+Madhya Pradesh,District Road,Excellent,5,4,2021-12-09,2021,7.6
+Rajasthan,Rural Road,Fair,9,2,2022-02-17,2022,6.58
+Kerala,Rural Road,Fair,6,2,2022-01-02,2022,8.48
+Karnataka,State Highway,Poor,10,1,2019-06-30,2019,9.9
+Uttar Pradesh,District Road,Poor,13,1,2018-09-25,2018,2.01
+Madhya Pradesh,Rural Road,Fair,9,2,2018-06-03,2018,5.22
+Uttar Pradesh,State Highway,Good,4,3,2022-05-18,2022,8.8
+Andhra Pradesh,Rural Road,Good,7,3,2021-03-18,2021,1.42
+Rajasthan,District Road,Very Poor,15,0,2022-04-29,2022,2.06
+West Bengal,National Highway,Fair,10,2,2019-10-31,2019,6.06
+Madhya Pradesh,National Highway,Good,3,3,2022-09-22,2022,6.8
+Karnataka,District Road,Good,2,3,2018-04-22,2018,6.95
+Rajasthan,State Highway,Excellent,2,4,2018-03-09,2018,8.34
+Rajasthan,National Highway,Good,6,3,2020-05-21,2020,5.9
+Kerala,National Highway,Good,3,3,2021-11-01,2021,2.49
+Gujarat,Rural Road,Very Poor,16,0,2021-10-30,2021,1.1
+Maharashtra,State Highway,Fair,7,2,2018-12-21,2018,2.6
+Maharashtra,District Road,Poor,15,1,2021-12-17,2021,7.77
+Tamil Nadu,State Highway,Very Poor,17,0,2019-06-06,2019,8.36
+Tamil Nadu,District Road,Excellent,5,4,2022-12-19,2022,5.12
+Maharashtra,National Highway,Good,5,3,2018-08-03,2018,9.56
+Gujarat,Rural Road,Good,7,3,2020-03-13,2020,5.12
+Uttar Pradesh,District Road,Poor,14,1,2018-10-24,2018,5.66
+Madhya Pradesh,District Road,Poor,14,1,2019-09-23,2019,9.85
+Andhra Pradesh,National Highway,Good,4,3,2021-07-21,2021,7.14
+Gujarat,Rural Road,Fair,8,2,2021-08-27,2021,9.17
+Gujarat,National Highway,Poor,12,1,2019-08-09,2019,6.02
+Gujarat,Rural Road,Good,2,3,2020-05-16,2020,2.91
+West Bengal,District Road,Very Poor,19,0,2021-11-07,2021,6.81
+Karnataka,District Road,Poor,14,1,2021-04-10,2021,8.33
+Karnataka,Rural Road,Good,7,3,2018-02-14,2018,7.82
+Madhya Pradesh,District Road,Fair,10,2,2018-11-18,2018,2.22
+Maharashtra,National Highway,Good,5,3,2019-10-12,2019,1.23
+Karnataka,State Highway,Poor,12,1,2022-03-26,2022,4.13
+West Bengal,Rural Road,Excellent,6,4,2021-02-10,2021,8.5
+West Bengal,State Highway,Good,7,3,2019-05-30,2019,6.87
+Maharashtra,State Highway,Good,4,3,2018-01-02,2018,7.75
+Rajasthan,State Highway,Good,2,3,2019-07-30,2019,6.81
+Tamil Nadu,District Road,Excellent,6,4,2022-12-12,2022,6.46
+Kerala,State Highway,Very Poor,18,0,2019-02-17,2019,1.19
+Maharashtra,Rural Road,Fair,9,2,2022-08-16,2022,3.26
+Gujarat,Rural Road,Very Poor,15,0,2020-09-16,2020,9.41
+West Bengal,National Highway,Excellent,3,4,2018-06-16,2018,7.59
+Maharashtra,State Highway,Fair,5,2,2019-10-15,2019,3.79
+Tamil Nadu,State Highway,Good,6,3,2020-06-22,2020,6.32
+West Bengal,State Highway,Excellent,1,4,2021-10-26,2021,7.51
+Rajasthan,National Highway,Poor,13,1,2021-01-16,2021,3.49
+Uttar Pradesh,District Road,Excellent,5,4,2020-02-14,2020,1.02
+Andhra Pradesh,National Highway,Excellent,3,4,2018-07-05,2018,6.08
+West Bengal,District Road,Good,5,3,2022-04-10,2022,6.37
+West Bengal,District Road,Very Poor,18,0,2022-12-13,2022,2.08
+Uttar Pradesh,District Road,Excellent,6,4,2019-10-20,2019,9.51
+Tamil Nadu,Rural Road,Fair,7,2,2020-11-13,2020,5.61
+West Bengal,National Highway,Poor,13,1,2021-12-19,2021,3.58
+Maharashtra,Rural Road,Poor,15,1,2018-11-02,2018,2.7
+Kerala,District Road,Very Poor,20,0,2019-04-27,2019,7.66
+Uttar Pradesh,State Highway,Good,4,3,2019-04-06,2019,7.8
+West Bengal,District Road,Fair,6,2,2018-05-22,2018,8.29
+Andhra Pradesh,State Highway,Very Poor,17,0,2022-12-28,2022,4.65
+Gujarat,National Highway,Poor,14,1,2019-08-22,2019,8.01
+Gujarat,District Road,Poor,15,1,2022-06-07,2022,5.74
+West Bengal,National Highway,Poor,11,1,2019-08-10,2019,9.57
+Tamil Nadu,District Road,Excellent,4,4,2019-05-02,2019,6.68
+Kerala,District Road,Very Poor,19,0,2019-11-04,2019,6.38
+Uttar Pradesh,State Highway,Excellent,3,4,2019-04-04,2019,9.64
+Madhya Pradesh,District Road,Very Poor,17,0,2022-08-14,2022,1.84
+Rajasthan,Rural Road,Good,7,3,2018-08-25,2018,8.44
+Andhra Pradesh,State Highway,Very Poor,18,0,2019-07-26,2019,3.03
+Maharashtra,District Road,Fair,8,2,2021-08-26,2021,8.3
+Maharashtra,National Highway,Good,4,3,2018-03-22,2018,9.52
+Kerala,State Highway,Good,4,3,2021-05-30,2021,9.11
+West Bengal,District Road,Very Poor,19,0,2020-09-02,2020,9.37
+Kerala,District Road,Very Poor,16,0,2021-08-23,2021,4.55
+Kerala,District Road,Good,2,3,2021-09-13,2021,3.7
+West Bengal,District Road,Fair,6,2,2018-11-19,2018,4.35
+West Bengal,State Highway,Fair,9,2,2022-05-18,2022,5.43
+Gujarat,District Road,Fair,5,2,2019-11-15,2019,8.83
+Gujarat,District Road,Good,3,3,2022-03-29,2022,8.31
+Maharashtra,State Highway,Good,3,3,2019-06-17,2019,8.5
+Maharashtra,Rural Road,Excellent,4,4,2018-10-21,2018,6.74
+Madhya Pradesh,District Road,Very Poor,19,0,2022-05-17,2022,7.3
+Rajasthan,Rural Road,Poor,12,1,2022-08-12,2022,1.11
+Tamil Nadu,State Highway,Excellent,4,4,2019-09-07,2019,7.04
+Andhra Pradesh,Rural Road,Fair,5,2,2022-02-05,2022,6.88
+Kerala,State Highway,Fair,8,2,2022-12-05,2022,6.56
+Madhya Pradesh,National Highway,Fair,8,2,2022-01-05,2022,6.14
+Karnataka,State Highway,Very Poor,16,0,2021-07-15,2021,1.32
+Karnataka,State Highway,Excellent,3,4,2019-10-02,2019,6.24
+Karnataka,State Highway,Good,3,3,2022-09-17,2022,7.03
+Maharashtra,District Road,Excellent,4,4,2021-02-26,2021,4.88
+Madhya Pradesh,Rural Road,Excellent,5,4,2019-03-17,2019,6.96
+Uttar Pradesh,National Highway,Good,4,3,2018-01-30,2018,7.5
+Andhra Pradesh,National Highway,Fair,9,2,2022-06-26,2022,3.03
+Tamil Nadu,Rural Road,Poor,13,1,2019-04-12,2019,3.66
+Kerala,National Highway,Poor,14,1,2018-02-15,2018,2.61
+Maharashtra,National Highway,Excellent,6,4,2019-06-02,2019,5.83
+Karnataka,State Highway,Poor,12,1,2018-02-22,2018,3.02
+Kerala,State Highway,Poor,12,1,2021-03-27,2021,6.4
+Uttar Pradesh,District Road,Poor,15,1,2018-09-24,2018,7.17
+Kerala,District Road,Fair,10,2,2019-04-26,2019,6.68
+West Bengal,Rural Road,Excellent,2,4,2021-02-11,2021,5.06
+Rajasthan,National Highway,Poor,11,1,2018-04-17,2018,6.76
+Tamil Nadu,District Road,Poor,14,1,2021-02-05,2021,1.41
+Tamil Nadu,State Highway,Excellent,4,4,2021-05-16,2021,5.1
+Rajasthan,State Highway,Excellent,6,4,2021-11-19,2021,7.91
+Tamil Nadu,District Road,Fair,6,2,2019-10-10,2019,5.08
+Madhya Pradesh,Rural Road,Fair,8,2,2019-01-19,2019,3.59
+Rajasthan,Rural Road,Poor,11,1,2022-12-09,2022,3.82
+Gujarat,State Highway,Poor,10,1,2022-06-11,2022,2.62
+Karnataka,National Highway,Good,7,3,2022-01-12,2022,1.48
+Gujarat,District Road,Fair,9,2,2022-04-06,2022,1.32
+Kerala,National Highway,Very Poor,20,0,2021-11-23,2021,4.19
+Gujarat,District Road,Poor,13,1,2021-04-17,2021,6.7
+Madhya Pradesh,State Highway,Fair,7,2,2022-12-01,2022,7.02
+Madhya Pradesh,Rural Road,Excellent,5,4,2020-08-12,2020,5.34
+Andhra Pradesh,State Highway,Good,3,3,2022-01-29,2022,5.77
+Uttar Pradesh,National Highway,Poor,11,1,2018-05-04,2018,2.86
+Madhya Pradesh,Rural Road,Fair,5,2,2018-11-02,2018,1.42
+West Bengal,State Highway,Poor,10,1,2019-03-01,2019,9.92
+West Bengal,National Highway,Very Poor,20,0,2020-06-28,2020,2.47
+West Bengal,National Highway,Fair,6,2,2022-06-12,2022,7.28
+Kerala,State Highway,Very Poor,16,0,2020-08-11,2020,8.76
+Rajasthan,State Highway,Good,3,3,2019-08-30,2019,2.93
+Uttar Pradesh,State Highway,Good,6,3,2022-08-03,2022,6.12
+Maharashtra,State Highway,Fair,6,2,2018-04-19,2018,2.64
+Andhra Pradesh,National Highway,Poor,10,1,2020-08-10,2020,8.58
+Andhra Pradesh,National Highway,Good,6,3,2020-09-28,2020,9.04
+Kerala,National Highway,Fair,10,2,2018-08-31,2018,7.01
+West Bengal,District Road,Excellent,1,4,2019-02-25,2019,1.42
+Maharashtra,Rural Road,Excellent,1,4,2020-10-16,2020,7.71
+West Bengal,District Road,Very Poor,19,0,2022-03-01,2022,2.43
+Gujarat,Rural Road,Fair,5,2,2021-07-30,2021,9.35
+Tamil Nadu,National Highway,Very Poor,19,0,2020-04-13,2020,9.88
+Uttar Pradesh,State Highway,Fair,10,2,2018-08-06,2018,9.79
+Tamil Nadu,National Highway,Excellent,4,4,2020-06-02,2020,4.05
+Tamil Nadu,State Highway,Poor,12,1,2018-10-19,2018,5.13
+Tamil Nadu,Rural Road,Good,4,3,2019-07-07,2019,2.4
+Kerala,Rural Road,Fair,9,2,2020-10-10,2020,1.34
+Madhya Pradesh,National Highway,Poor,10,1,2021-04-06,2021,4.79
+Madhya Pradesh,National Highway,Good,3,3,2020-12-05,2020,6.2
+Kerala,State Highway,Excellent,4,4,2018-02-24,2018,7.03
+Rajasthan,Rural Road,Excellent,5,4,2018-03-03,2018,9.09
+Karnataka,District Road,Very Poor,20,0,2021-05-13,2021,6.56
+Madhya Pradesh,State Highway,Poor,12,1,2020-11-30,2020,4.08
+Madhya Pradesh,State Highway,Excellent,3,4,2019-01-30,2019,5.83
+Maharashtra,Rural Road,Very Poor,15,0,2020-11-30,2020,2.5
+Andhra Pradesh,State Highway,Very Poor,17,0,2022-03-20,2022,2.91
+Rajasthan,District Road,Very Poor,19,0,2020-07-12,2020,1.6
+Andhra Pradesh,National Highway,Excellent,5,4,2018-02-17,2018,9.03
+Rajasthan,District Road,Very Poor,19,0,2021-12-23,2021,2.76
+Tamil Nadu,Rural Road,Excellent,5,4,2018-01-24,2018,9.67
+Maharashtra,Rural Road,Good,7,3,2021-06-04,2021,1.31
+Gujarat,National Highway,Very Poor,15,0,2018-09-21,2018,8.63
+Kerala,District Road,Fair,10,2,2020-05-25,2020,9.26
+Madhya Pradesh,National Highway,Good,6,3,2022-04-23,2022,7.03
+Gujarat,District Road,Good,7,3,2021-07-30,2021,4.02
+Madhya Pradesh,District Road,Fair,6,2,2021-02-22,2021,6.88
+Karnataka,District Road,Fair,8,2,2019-12-18,2019,2.07
+Rajasthan,State Highway,Fair,8,2,2020-12-09,2020,2.24
+Kerala,Rural Road,Fair,6,2,2019-05-14,2019,5.17
+Tamil Nadu,State Highway,Excellent,1,4,2021-06-02,2021,3.6
+Uttar Pradesh,State Highway,Fair,8,2,2020-04-13,2020,4.25
+Uttar Pradesh,National Highway,Excellent,3,4,2018-09-01,2018,8.05
+Karnataka,Rural Road,Very Poor,20,0,2022-06-26,2022,7.55
+Uttar Pradesh,District Road,Very Poor,18,0,2022-04-12,2022,4.73
+Madhya Pradesh,National Highway,Excellent,3,4,2018-10-26,2018,5.51
+West Bengal,State Highway,Excellent,5,4,2022-08-17,2022,5.17
+Maharashtra,National Highway,Poor,14,1,2019-12-07,2019,6.13
+Kerala,Rural Road,Fair,7,2,2022-09-24,2022,7.04
+Andhra Pradesh,State Highway,Excellent,2,4,2018-02-02,2018,7.4
+Maharashtra,State Highway,Poor,12,1,2022-07-20,2022,4.88
+Rajasthan,National Highway,Very Poor,16,0,2018-11-15,2018,5.66
+Madhya Pradesh,State Highway,Good,6,3,2020-12-28,2020,5.53
+Uttar Pradesh,State Highway,Excellent,2,4,2018-06-08,2018,2.09
+Andhra Pradesh,State Highway,Fair,7,2,2019-01-14,2019,5.87
+Rajasthan,National Highway,Fair,7,2,2019-11-09,2019,3.61
+Andhra Pradesh,National Highway,Fair,8,2,2022-02-20,2022,1.07
+Uttar Pradesh,Rural Road,Fair,8,2,2019-05-14,2019,7.77
+Gujarat,State Highway,Excellent,4,4,2019-11-16,2019,8.81
+Gujarat,Rural Road,Fair,10,2,2020-01-08,2020,1.73
+Tamil Nadu,District Road,Poor,14,1,2020-08-17,2020,6.41
+Gujarat,Rural Road,Very Poor,17,0,2019-10-12,2019,2.67
+Maharashtra,National Highway,Excellent,6,4,2022-02-15,2022,7.53
+West Bengal,Rural Road,Poor,12,1,2021-03-29,2021,1.91
+Gujarat,District Road,Excellent,5,4,2020-11-18,2020,5.15
+Madhya Pradesh,District Road,Excellent,6,4,2021-07-06,2021,6.41
+Rajasthan,National Highway,Fair,6,2,2020-12-14,2020,8.65
+Gujarat,State Highway,Excellent,3,4,2021-12-11,2021,6.38
+Rajasthan,District Road,Good,6,3,2021-10-24,2021,2.17
+Gujarat,District Road,Excellent,2,4,2021-06-28,2021,9.37
+Kerala,National Highway,Very Poor,20,0,2020-07-18,2020,3.78
+West Bengal,State Highway,Fair,6,2,2018-02-09,2018,4.59
+Maharashtra,National Highway,Poor,13,1,2020-04-28,2020,6.81
+Tamil Nadu,Rural Road,Good,4,3,2020-05-01,2020,7.97
+Andhra Pradesh,State Highway,Very Poor,18,0,2021-01-08,2021,2.6
+Kerala,National Highway,Excellent,1,4,2021-02-03,2021,5.95
+Karnataka,National Highway,Excellent,6,4,2021-12-05,2021,7.05
+Kerala,National Highway,Good,3,3,2020-07-21,2020,8.52
+Tamil Nadu,Rural Road,Excellent,1,4,2018-07-24,2018,7.15
+Tamil Nadu,State Highway,Poor,15,1,2021-10-01,2021,3.8
+Madhya Pradesh,District Road,Poor,12,1,2022-12-19,2022,7.96
+Karnataka,Rural Road,Excellent,1,4,2020-08-05,2020,4.31
+Tamil Nadu,National Highway,Very Poor,15,0,2022-05-13,2022,5.86
+Maharashtra,District Road,Poor,10,1,2020-03-18,2020,1.46
+Andhra Pradesh,District Road,Excellent,1,4,2022-03-15,2022,5.71
+Tamil Nadu,District Road,Excellent,2,4,2022-02-18,2022,7.41
+Uttar Pradesh,Rural Road,Good,5,3,2021-05-25,2021,8.97
+Madhya Pradesh,Rural Road,Good,5,3,2021-11-28,2021,9.25
+Uttar Pradesh,Rural Road,Poor,11,1,2018-01-29,2018,8.47
+Madhya Pradesh,National Highway,Excellent,2,4,2021-04-13,2021,8.47
+Karnataka,Rural Road,Poor,12,1,2021-09-09,2021,3.05
+Kerala,State Highway,Fair,8,2,2020-02-22,2020,1.78
+Rajasthan,State Highway,Good,6,3,2019-06-30,2019,7.53
+Andhra Pradesh,Rural Road,Very Poor,16,0,2018-06-20,2018,1.24
+Gujarat,Rural Road,Poor,10,1,2022-06-19,2022,6.25
+Kerala,National Highway,Poor,13,1,2019-03-02,2019,8.76
+West Bengal,National Highway,Good,7,3,2022-01-21,2022,9.95
+Madhya Pradesh,District Road,Excellent,2,4,2019-03-21,2019,9.26
+Kerala,Rural Road,Excellent,4,4,2021-11-13,2021,3.68
+Karnataka,National Highway,Fair,8,2,2022-10-17,2022,5.56
+Maharashtra,District Road,Good,7,3,2022-10-10,2022,3.11
+West Bengal,State Highway,Poor,11,1,2022-08-06,2022,3.41
+Tamil Nadu,District Road,Fair,7,2,2019-05-12,2019,6.22
+Uttar Pradesh,Rural Road,Excellent,4,4,2020-07-05,2020,6.29
+Maharashtra,National Highway,Very Poor,15,0,2022-07-22,2022,7.07
+Kerala,National Highway,Very Poor,16,0,2021-07-15,2021,3.15
+Kerala,State Highway,Good,7,3,2021-06-12,2021,1.37
+Kerala,District Road,Fair,6,2,2022-11-16,2022,6.24
+Uttar Pradesh,District Road,Very Poor,15,0,2019-06-06,2019,8.38
+Karnataka,National Highway,Fair,10,2,2021-04-11,2021,3.42
+Rajasthan,State Highway,Fair,8,2,2019-08-28,2019,8.7
+Gujarat,Rural Road,Fair,6,2,2018-05-14,2018,5.41
+Kerala,Rural Road,Good,2,3,2019-04-19,2019,4.76
+Andhra Pradesh,National Highway,Excellent,2,4,2021-10-15,2021,7.34
+Karnataka,State Highway,Fair,7,2,2019-09-11,2019,8.7
+Madhya Pradesh,District Road,Poor,14,1,2020-04-19,2020,2.82
+West Bengal,State Highway,Poor,12,1,2021-11-17,2021,6.37
+Kerala,Rural Road,Very Poor,15,0,2018-12-20,2018,1.8
+West Bengal,National Highway,Good,5,3,2021-02-07,2021,7.18
+Karnataka,National Highway,Excellent,2,4,2020-09-14,2020,2.53
+Karnataka,District Road,Very Poor,18,0,2020-01-19,2020,6.19
+Gujarat,Rural Road,Excellent,5,4,2022-11-23,2022,7.22
+Andhra Pradesh,District Road,Very Poor,19,0,2019-04-07,2019,1.67
+Gujarat,National Highway,Poor,13,1,2018-07-06,2018,4.06
+Madhya Pradesh,State Highway,Poor,11,1,2018-05-31,2018,9.65
+Kerala,District Road,Good,2,3,2021-03-20,2021,8.89
+Andhra Pradesh,District Road,Very Poor,16,0,2018-08-29,2018,7.29
+Uttar Pradesh,Rural Road,Poor,12,1,2019-01-24,2019,3.66
+Kerala,State Highway,Excellent,2,4,2019-10-12,2019,4.09
+Madhya Pradesh,State Highway,Very Poor,19,0,2018-03-16,2018,1.65
+Maharashtra,Rural Road,Excellent,6,4,2021-10-09,2021,5.66
+West Bengal,National Highway,Fair,9,2,2018-01-26,2018,6.94
+Andhra Pradesh,District Road,Good,6,3,2018-05-30,2018,7.46
+West Bengal,Rural Road,Poor,11,1,2019-05-31,2019,8.53
+Rajasthan,State Highway,Excellent,6,4,2019-01-27,2019,8.73
+Rajasthan,National Highway,Fair,8,2,2020-08-28,2020,2.58
+Tamil Nadu,District Road,Good,2,3,2019-09-07,2019,8.62
+Uttar Pradesh,District Road,Fair,5,2,2018-12-07,2018,1.46
+Madhya Pradesh,State Highway,Very Poor,16,0,2021-01-17,2021,7.4
+Andhra Pradesh,District Road,Very Poor,20,0,2018-11-23,2018,2.77
+Madhya Pradesh,District Road,Very Poor,15,0,2021-08-20,2021,5.17
+West Bengal,National Highway,Excellent,5,4,2018-01-26,2018,3.28
+West Bengal,State Highway,Very Poor,20,0,2019-10-04,2019,1.07
+Maharashtra,State Highway,Poor,13,1,2022-07-23,2022,5.89
+Uttar Pradesh,District Road,Very Poor,15,0,2018-08-16,2018,3.89
+West Bengal,State Highway,Poor,14,1,2022-08-26,2022,2.43
+Tamil Nadu,District Road,Good,4,3,2019-11-10,2019,7.38
+Andhra Pradesh,District Road,Fair,7,2,2018-09-27,2018,8.38
+Tamil Nadu,State Highway,Excellent,1,4,2020-06-30,2020,1.04
+Maharashtra,National Highway,Poor,13,1,2018-10-27,2018,1.24
+Kerala,District Road,Fair,7,2,2019-10-06,2019,6.99
+Maharashtra,Rural Road,Good,5,3,2020-09-30,2020,2.04
+West Bengal,State Highway,Fair,10,2,2020-05-11,2020,5.39
+Karnataka,State Highway,Poor,11,1,2020-10-08,2020,9.66
+Uttar Pradesh,National Highway,Good,7,3,2019-10-17,2019,7.8
+Kerala,Rural Road,Good,2,3,2020-11-14,2020,3.72
+Madhya Pradesh,State Highway,Very Poor,16,0,2021-02-09,2021,1.71
+Rajasthan,State Highway,Good,3,3,2022-04-02,2022,4.78
+Uttar Pradesh,District Road,Poor,12,1,2021-10-28,2021,8.49
+Uttar Pradesh,Rural Road,Fair,9,2,2021-12-07,2021,5.09
+Gujarat,District Road,Very Poor,16,0,2021-09-02,2021,9.3
+Tamil Nadu,District Road,Excellent,3,4,2020-08-28,2020,6.51
+Andhra Pradesh,State Highway,Excellent,3,4,2018-06-28,2018,3.17
+Gujarat,Rural Road,Good,7,3,2021-08-18,2021,7.41
+Uttar Pradesh,Rural Road,Excellent,5,4,2022-03-05,2022,5.74
+Madhya Pradesh,Rural Road,Fair,6,2,2021-03-13,2021,2.71
+Kerala,District Road,Very Poor,19,0,2019-12-22,2019,1.05
+Karnataka,District Road,Good,3,3,2019-06-13,2019,8.99
+Kerala,District Road,Poor,15,1,2019-07-16,2019,4.24
+Gujarat,Rural Road,Very Poor,15,0,2022-05-28,2022,2.33
+Kerala,Rural Road,Good,7,3,2021-12-02,2021,2.22
+West Bengal,National Highway,Fair,7,2,2020-02-29,2020,4.93
+Tamil Nadu,State Highway,Poor,11,1,2021-07-11,2021,7.74
+Uttar Pradesh,State Highway,Excellent,6,4,2022-09-13,2022,2.94
+Maharashtra,Rural Road,Very Poor,19,0,2021-05-30,2021,3.8
+Kerala,District Road,Very Poor,18,0,2022-01-18,2022,1.18
+Tamil Nadu,District Road,Poor,10,1,2020-10-11,2020,7.65
+Maharashtra,Rural Road,Excellent,6,4,2018-10-16,2018,8.48
+Rajasthan,District Road,Excellent,2,4,2019-03-18,2019,6.25
+Gujarat,Rural Road,Excellent,6,4,2021-06-27,2021,7.49
+Kerala,Rural Road,Good,4,3,2018-05-22,2018,2.67
+Rajasthan,District Road,Good,6,3,2019-04-01,2019,2.56
+Kerala,District Road,Poor,10,1,2019-10-20,2019,9.37
+Gujarat,State Highway,Fair,10,2,2018-11-21,2018,4.96
+Gujarat,National Highway,Poor,15,1,2020-05-05,2020,5.07
+Kerala,Rural Road,Poor,14,1,2021-05-12,2021,8.53
+Gujarat,National Highway,Good,6,3,2021-11-29,2021,6.52
+Kerala,State Highway,Poor,11,1,2019-02-07,2019,8.09
+West Bengal,National Highway,Fair,7,2,2020-05-20,2020,2.18
+Andhra Pradesh,Rural Road,Excellent,6,4,2021-02-02,2021,7.26
+Andhra Pradesh,District Road,Fair,10,2,2018-03-24,2018,1.91
+Gujarat,National Highway,Very Poor,20,0,2020-07-16,2020,8.74
+Uttar Pradesh,State Highway,Very Poor,16,0,2021-05-13,2021,9.9
+Maharashtra,State Highway,Poor,11,1,2019-09-17,2019,7.1
+Karnataka,State Highway,Fair,9,2,2018-12-29,2018,7.24
+Uttar Pradesh,Rural Road,Good,5,3,2022-09-22,2022,5.38
+Karnataka,District Road,Very Poor,20,0,2021-06-13,2021,1.3
+Maharashtra,District Road,Excellent,3,4,2018-04-16,2018,5.52
+Tamil Nadu,State Highway,Excellent,1,4,2020-02-28,2020,1.07
+Madhya Pradesh,Rural Road,Fair,7,2,2022-05-27,2022,2.81
+Tamil Nadu,National Highway,Fair,5,2,2018-05-31,2018,6.41
+West Bengal,Rural Road,Good,6,3,2022-04-15,2022,6.22
+Tamil Nadu,State Highway,Poor,14,1,2020-04-05,2020,3.45
+Maharashtra,Rural Road,Very Poor,19,0,2021-04-16,2021,6.78
+West Bengal,National Highway,Poor,14,1,2019-01-21,2019,8.92
+Tamil Nadu,Rural Road,Good,4,3,2020-09-13,2020,6.29
+West Bengal,State Highway,Excellent,1,4,2022-07-27,2022,5.39
+Gujarat,State Highway,Poor,12,1,2020-04-06,2020,7.35
+Kerala,Rural Road,Very Poor,19,0,2019-08-08,2019,3.99
+Uttar Pradesh,District Road,Fair,10,2,2019-02-08,2019,7.51
+Rajasthan,National Highway,Good,7,3,2019-08-21,2019,2.23
+Kerala,Rural Road,Poor,14,1,2020-01-28,2020,8.13
+Maharashtra,Rural Road,Poor,13,1,2018-04-20,2018,9.1
+Uttar Pradesh,National Highway,Fair,6,2,2022-01-17,2022,4.62
+Karnataka,Rural Road,Poor,13,1,2020-11-16,2020,9.74
+Gujarat,District Road,Excellent,3,4,2022-06-12,2022,8.02
+Tamil Nadu,State Highway,Excellent,3,4,2021-12-30,2021,7.16
+West Bengal,Rural Road,Poor,14,1,2019-12-23,2019,7.68
+Andhra Pradesh,State Highway,Poor,11,1,2022-08-07,2022,5.44
+Andhra Pradesh,National Highway,Good,2,3,2021-08-08,2021,5.55
+Tamil Nadu,National Highway,Excellent,5,4,2019-01-11,2019,3.19
+Rajasthan,District Road,Poor,13,1,2022-08-04,2022,8.95
+Andhra Pradesh,District Road,Fair,5,2,2018-05-03,2018,4.92
+Andhra Pradesh,National Highway,Good,4,3,2022-06-07,2022,2.44
+West Bengal,District Road,Poor,13,1,2022-02-24,2022,8.48
+Gujarat,National Highway,Fair,7,2,2020-01-17,2020,8.02
+West Bengal,District Road,Very Poor,18,0,2022-09-07,2022,5.91
+Madhya Pradesh,District Road,Good,3,3,2020-06-26,2020,8.93
+Uttar Pradesh,National Highway,Fair,5,2,2021-05-10,2021,8.21
+Maharashtra,Rural Road,Poor,13,1,2020-10-18,2020,4.63
+Gujarat,District Road,Poor,11,1,2021-01-06,2021,6.18
+Madhya Pradesh,Rural Road,Good,6,3,2019-08-07,2019,3.86
+Madhya Pradesh,Rural Road,Very Poor,19,0,2018-07-28,2018,2.23
+Kerala,State Highway,Poor,12,1,2019-02-23,2019,6.12
+Karnataka,National Highway,Very Poor,17,0,2018-03-31,2018,5.21
+Kerala,National Highway,Fair,10,2,2021-06-16,2021,9.13
+Karnataka,National Highway,Poor,13,1,2021-10-04,2021,3.76
+Andhra Pradesh,District Road,Excellent,1,4,2018-10-02,2018,6.5
+Karnataka,National Highway,Fair,7,2,2019-10-28,2019,2.02
+Madhya Pradesh,Rural Road,Very Poor,16,0,2019-11-25,2019,6.24
+Tamil Nadu,National Highway,Excellent,4,4,2018-01-05,2018,3.86
+Maharashtra,District Road,Very Poor,20,0,2020-05-07,2020,2.34
+Kerala,State Highway,Excellent,1,4,2021-12-04,2021,6.33
+Gujarat,District Road,Good,4,3,2022-01-02,2022,8.31
+Gujarat,Rural Road,Excellent,6,4,2019-06-08,2019,6.81
+Uttar Pradesh,Rural Road,Excellent,5,4,2021-05-02,2021,3.94
+Andhra Pradesh,National Highway,Excellent,6,4,2020-11-05,2020,7.97
+Madhya Pradesh,District Road,Good,7,3,2018-08-05,2018,7.31
+Rajasthan,National Highway,Good,3,3,2022-01-15,2022,2.99
+Andhra Pradesh,District Road,Good,4,3,2018-09-17,2018,7.95
+Tamil Nadu,National Highway,Excellent,6,4,2018-07-10,2018,5.08
+Maharashtra,Rural Road,Good,7,3,2021-06-08,2021,5.59
+Maharashtra,State Highway,Very Poor,17,0,2019-09-29,2019,9.61
+Rajasthan,District Road,Excellent,2,4,2019-02-10,2019,6.6
+West Bengal,Rural Road,Excellent,2,4,2021-11-06,2021,5.51
+West Bengal,Rural Road,Very Poor,20,0,2022-04-22,2022,4.76
+Uttar Pradesh,Rural Road,Excellent,1,4,2020-03-29,2020,4.14
+Andhra Pradesh,State Highway,Very Poor,19,0,2021-07-16,2021,9.76
+Tamil Nadu,National Highway,Excellent,4,4,2021-04-13,2021,2.76
+Karnataka,National Highway,Poor,13,1,2018-08-24,2018,2.38
+Karnataka,National Highway,Excellent,2,4,2019-04-18,2019,6.57
+Gujarat,District Road,Excellent,5,4,2019-12-06,2019,3.62
+Gujarat,State Highway,Excellent,1,4,2020-03-28,2020,7.3
+Uttar Pradesh,State Highway,Very Poor,20,0,2022-12-20,2022,6.34
+Karnataka,State Highway,Excellent,6,4,2021-03-26,2021,4.28
+Gujarat,District Road,Very Poor,18,0,2022-11-26,2022,4.61
+Tamil Nadu,District Road,Excellent,4,4,2021-08-04,2021,1.6
+Uttar Pradesh,State Highway,Poor,13,1,2021-01-31,2021,8.14
+Gujarat,District Road,Good,3,3,2020-11-23,2020,6.12
+Uttar Pradesh,District Road,Good,4,3,2020-07-03,2020,4.97
+Gujarat,Rural Road,Poor,11,1,2020-11-17,2020,2.32
+West Bengal,State Highway,Good,3,3,2018-07-04,2018,1.64
+Rajasthan,National Highway,Poor,11,1,2022-02-03,2022,1.35
+Karnataka,District Road,Excellent,2,4,2019-04-05,2019,4.65
+West Bengal,State Highway,Poor,12,1,2018-09-17,2018,5.79
+Karnataka,District Road,Fair,10,2,2022-11-05,2022,9.77
+Karnataka,Rural Road,Fair,7,2,2018-08-31,2018,4.8
+Karnataka,State Highway,Poor,14,1,2019-03-06,2019,8.12
+Karnataka,Rural Road,Excellent,3,4,2020-05-25,2020,4.08
+Rajasthan,District Road,Good,2,3,2018-10-05,2018,2.26
+Uttar Pradesh,Rural Road,Very Poor,19,0,2021-09-16,2021,6.87
+Tamil Nadu,Rural Road,Excellent,2,4,2022-11-01,2022,4.57
+Maharashtra,State Highway,Very Poor,19,0,2022-09-29,2022,1.73
+Maharashtra,District Road,Good,3,3,2019-03-21,2019,8.54
+Uttar Pradesh,District Road,Poor,11,1,2019-10-03,2019,6.05
+Tamil Nadu,Rural Road,Poor,13,1,2020-03-21,2020,2.01
+Kerala,State Highway,Excellent,1,4,2020-07-12,2020,9.44
+Andhra Pradesh,National Highway,Good,7,3,2022-08-07,2022,8.13
+Andhra Pradesh,National Highway,Very Poor,18,0,2021-10-25,2021,1.64
+Maharashtra,District Road,Excellent,5,4,2020-11-03,2020,8.13
+Maharashtra,National Highway,Very Poor,16,0,2022-04-12,2022,8.28
+Uttar Pradesh,District Road,Excellent,2,4,2021-01-09,2021,1.63
+Kerala,State Highway,Fair,7,2,2018-05-29,2018,6.46
+Rajasthan,Rural Road,Good,3,3,2022-08-26,2022,7.66
+Maharashtra,Rural Road,Very Poor,20,0,2021-04-16,2021,4.67
+Maharashtra,National Highway,Very Poor,19,0,2020-06-25,2020,9.89
+Rajasthan,District Road,Poor,14,1,2019-07-27,2019,4.47
+Karnataka,District Road,Poor,13,1,2021-09-16,2021,7.86
+Tamil Nadu,State Highway,Fair,6,2,2022-07-13,2022,6.82
+Karnataka,State Highway,Poor,12,1,2022-10-21,2022,6.69
+Kerala,District Road,Very Poor,15,0,2021-05-30,2021,9.63
+Rajasthan,Rural Road,Fair,9,2,2021-12-07,2021,2.18
+Kerala,National Highway,Excellent,4,4,2018-03-02,2018,6.62
+Madhya Pradesh,Rural Road,Very Poor,15,0,2022-04-04,2022,9.24
+Karnataka,State Highway,Good,3,3,2020-09-25,2020,3.49
+Tamil Nadu,State Highway,Excellent,4,4,2018-03-02,2018,9.37
+Maharashtra,District Road,Very Poor,17,0,2021-05-04,2021,5.54
+Uttar Pradesh,National Highway,Poor,14,1,2018-08-11,2018,2.9
+Gujarat,District Road,Excellent,1,4,2021-08-07,2021,1.59
+Andhra Pradesh,District Road,Good,6,3,2019-04-07,2019,2.64
+Andhra Pradesh,National Highway,Very Poor,19,0,2019-10-15,2019,7.71
+Karnataka,State Highway,Excellent,3,4,2019-03-19,2019,4.42
+Uttar Pradesh,Rural Road,Good,7,3,2021-03-15,2021,9.26
+Kerala,Rural Road,Very Poor,20,0,2022-03-31,2022,3.12
+Madhya Pradesh,District Road,Excellent,3,4,2019-12-07,2019,1.46
+Uttar Pradesh,National Highway,Fair,5,2,2018-06-01,2018,2.21
+Uttar Pradesh,National Highway,Good,4,3,2022-09-28,2022,6.18
+Maharashtra,State Highway,Good,4,3,2020-07-29,2020,9.13
+Maharashtra,National Highway,Good,4,3,2022-01-22,2022,9.63
+Rajasthan,Rural Road,Good,6,3,2021-08-18,2021,5.89
+Kerala,National Highway,Very Poor,18,0,2020-08-25,2020,3.0
+West Bengal,Rural Road,Poor,11,1,2021-05-21,2021,2.71
+Tamil Nadu,Rural Road,Excellent,1,4,2020-04-30,2020,4.97
+West Bengal,District Road,Poor,10,1,2018-06-28,2018,6.09
+Tamil Nadu,Rural Road,Fair,7,2,2019-08-11,2019,5.69
+Andhra Pradesh,District Road,Good,4,3,2019-12-11,2019,6.03
+Andhra Pradesh,National Highway,Excellent,6,4,2019-12-09,2019,1.57
+Madhya Pradesh,National Highway,Good,7,3,2020-03-03,2020,4.72
+Rajasthan,Rural Road,Good,3,3,2020-12-17,2020,5.94
+Tamil Nadu,District Road,Good,6,3,2020-11-17,2020,8.89
+Rajasthan,Rural Road,Excellent,4,4,2022-02-21,2022,3.81
+Andhra Pradesh,National Highway,Fair,5,2,2020-08-24,2020,1.68
+Kerala,State Highway,Excellent,3,4,2022-07-17,2022,4.03
+Uttar Pradesh,State Highway,Very Poor,18,0,2020-03-21,2020,4.62
+Andhra Pradesh,District Road,Excellent,3,4,2019-09-24,2019,3.6
+Gujarat,State Highway,Excellent,6,4,2019-10-09,2019,2.19
+Andhra Pradesh,District Road,Poor,14,1,2020-05-31,2020,1.16
+Rajasthan,District Road,Very Poor,18,0,2019-02-06,2019,5.63
+Maharashtra,National Highway,Poor,13,1,2019-04-20,2019,1.79
+Andhra Pradesh,State Highway,Excellent,3,4,2018-02-01,2018,8.41
+Andhra Pradesh,State Highway,Very Poor,17,0,2019-09-05,2019,9.7
+Karnataka,District Road,Good,2,3,2019-06-29,2019,7.47
+Tamil Nadu,Rural Road,Poor,15,1,2022-12-19,2022,8.39
+Rajasthan,District Road,Excellent,6,4,2020-06-22,2020,7.39
+Tamil Nadu,National Highway,Good,2,3,2019-05-25,2019,4.88
+Gujarat,National Highway,Very Poor,16,0,2019-10-18,2019,9.55
+Karnataka,District Road,Poor,13,1,2020-10-25,2020,7.35
+Maharashtra,State Highway,Excellent,2,4,2019-07-05,2019,7.98
+Uttar Pradesh,Rural Road,Very Poor,15,0,2020-05-24,2020,5.81
+Andhra Pradesh,National Highway,Good,3,3,2022-11-04,2022,9.39
+Maharashtra,State Highway,Excellent,2,4,2022-08-22,2022,7.47
+Kerala,National Highway,Excellent,3,4,2020-02-06,2020,2.9
+Andhra Pradesh,National Highway,Poor,10,1,2020-08-13,2020,8.01
+Kerala,District Road,Poor,11,1,2018-08-13,2018,4.51
+West Bengal,National Highway,Excellent,4,4,2022-01-03,2022,8.17
+Karnataka,District Road,Fair,10,2,2018-12-05,2018,7.96
+Kerala,State Highway,Poor,10,1,2021-06-25,2021,6.73
+Gujarat,Rural Road,Poor,13,1,2020-10-30,2020,5.83
+Kerala,National Highway,Very Poor,17,0,2022-05-07,2022,6.85
+Rajasthan,National Highway,Fair,10,2,2022-07-21,2022,5.96
+Kerala,State Highway,Excellent,1,4,2021-03-10,2021,2.27
+Tamil Nadu,Rural Road,Very Poor,18,0,2020-12-28,2020,2.49
+Uttar Pradesh,Rural Road,Excellent,4,4,2021-01-22,2021,4.04
+Tamil Nadu,State Highway,Excellent,2,4,2021-12-17,2021,3.27
+Andhra Pradesh,Rural Road,Fair,6,2,2018-01-29,2018,6.23
+Kerala,National Highway,Excellent,6,4,2022-02-01,2022,1.53
+Karnataka,State Highway,Poor,10,1,2021-04-27,2021,1.47
+Gujarat,National Highway,Very Poor,17,0,2021-09-28,2021,7.82
+Maharashtra,National Highway,Fair,5,2,2022-09-28,2022,5.96
+Andhra Pradesh,State Highway,Very Poor,17,0,2022-02-15,2022,9.63
+Gujarat,State Highway,Poor,15,1,2018-03-25,2018,2.89
+Gujarat,District Road,Poor,15,1,2022-02-02,2022,9.72
+Andhra Pradesh,State Highway,Poor,14,1,2019-08-19,2019,5.77
+Tamil Nadu,Rural Road,Excellent,1,4,2022-03-07,2022,4.86
+Madhya Pradesh,Rural Road,Very Poor,15,0,2022-03-16,2022,7.5
+Andhra Pradesh,Rural Road,Good,7,3,2020-11-22,2020,4.38
+Andhra Pradesh,District Road,Fair,10,2,2018-11-17,2018,5.21
+Kerala,State Highway,Very Poor,17,0,2022-12-16,2022,3.57
+Tamil Nadu,District Road,Fair,10,2,2020-05-24,2020,9.92
+Uttar Pradesh,Rural Road,Poor,15,1,2022-03-17,2022,4.06
+West Bengal,State Highway,Excellent,2,4,2021-09-11,2021,7.37
+Uttar Pradesh,State Highway,Poor,14,1,2021-07-05,2021,4.46
+Madhya Pradesh,Rural Road,Fair,7,2,2020-05-20,2020,3.24
+Kerala,National Highway,Excellent,2,4,2022-07-29,2022,9.8
+Maharashtra,District Road,Very Poor,17,0,2019-11-28,2019,7.1
+Gujarat,District Road,Fair,6,2,2020-07-24,2020,3.43
+Kerala,Rural Road,Good,5,3,2019-01-31,2019,8.49
+Tamil Nadu,District Road,Excellent,5,4,2021-07-29,2021,1.04
+Gujarat,Rural Road,Fair,9,2,2019-10-28,2019,3.93
+Tamil Nadu,National Highway,Poor,12,1,2020-11-14,2020,6.14
+Andhra Pradesh,State Highway,Excellent,4,4,2021-01-03,2021,7.37
+Andhra Pradesh,National Highway,Fair,6,2,2022-09-22,2022,1.97
+Gujarat,District Road,Good,6,3,2022-02-03,2022,4.65
+Maharashtra,National Highway,Excellent,3,4,2022-01-29,2022,9.75
+Rajasthan,District Road,Good,5,3,2021-08-10,2021,2.42
+Maharashtra,Rural Road,Very Poor,18,0,2020-05-18,2020,4.16
+Gujarat,Rural Road,Fair,8,2,2020-09-23,2020,4.58
+Maharashtra,National Highway,Good,3,3,2019-08-29,2019,8.15
+Tamil Nadu,Rural Road,Good,5,3,2019-12-01,2019,9.59
+West Bengal,District Road,Poor,15,1,2018-04-07,2018,7.1
+Kerala,Rural Road,Fair,6,2,2019-06-20,2019,3.4
+Madhya Pradesh,District Road,Poor,11,1,2019-02-02,2019,5.4
+Andhra Pradesh,Rural Road,Poor,13,1,2021-05-06,2021,2.13
+Karnataka,State Highway,Very Poor,17,0,2018-10-20,2018,8.89
+West Bengal,National Highway,Excellent,5,4,2022-07-11,2022,8.6
+Rajasthan,National Highway,Poor,11,1,2021-01-11,2021,5.26
+Karnataka,District Road,Poor,14,1,2022-02-08,2022,6.63
+Madhya Pradesh,State Highway,Excellent,2,4,2021-12-19,2021,2.8
+Rajasthan,Rural Road,Excellent,6,4,2021-07-06,2021,8.09
+Tamil Nadu,District Road,Excellent,3,4,2022-11-27,2022,5.25
+Kerala,Rural Road,Poor,10,1,2019-10-11,2019,6.99
+Karnataka,Rural Road,Poor,14,1,2019-04-12,2019,6.83
+Rajasthan,Rural Road,Very Poor,17,0,2018-07-03,2018,3.12
+Karnataka,National Highway,Excellent,1,4,2020-08-07,2020,4.28
+Uttar Pradesh,District Road,Good,6,3,2021-07-06,2021,1.56
+Gujarat,Rural Road,Very Poor,15,0,2018-07-19,2018,2.58
+West Bengal,Rural Road,Good,2,3,2018-04-05,2018,8.45
+Rajasthan,Rural Road,Fair,6,2,2020-07-27,2020,7.25
+Karnataka,State Highway,Very Poor,16,0,2021-02-16,2021,9.14
+Uttar Pradesh,District Road,Fair,8,2,2019-02-20,2019,7.98
+Madhya Pradesh,Rural Road,Good,5,3,2021-07-31,2021,6.77
+Madhya Pradesh,District Road,Fair,7,2,2022-04-26,2022,1.97
+Maharashtra,National Highway,Excellent,3,4,2020-03-14,2020,4.06
+Karnataka,State Highway,Fair,7,2,2021-07-04,2021,7.81
+Uttar Pradesh,State Highway,Excellent,3,4,2022-12-17,2022,4.16
+Tamil Nadu,State Highway,Poor,11,1,2020-12-25,2020,9.85
+Madhya Pradesh,District Road,Good,4,3,2018-01-18,2018,8.76
+Gujarat,District Road,Fair,10,2,2021-11-04,2021,2.68
+Rajasthan,State Highway,Good,6,3,2018-02-04,2018,4.43
+Gujarat,National Highway,Good,4,3,2019-12-30,2019,7.26
+Madhya Pradesh,State Highway,Good,7,3,2018-01-25,2018,4.17
+Tamil Nadu,State Highway,Excellent,1,4,2018-09-12,2018,2.11
+Tamil Nadu,District Road,Poor,15,1,2018-07-31,2018,5.84
+Uttar Pradesh,District Road,Very Poor,17,0,2019-11-03,2019,3.17
+Uttar Pradesh,National Highway,Excellent,6,4,2020-05-05,2020,2.36
+Karnataka,State Highway,Very Poor,19,0,2021-11-27,2021,6.45
+Kerala,State Highway,Poor,10,1,2019-12-14,2019,2.42
+Rajasthan,District Road,Excellent,3,4,2020-03-11,2020,1.11
+Kerala,Rural Road,Fair,8,2,2020-04-05,2020,9.33
+Tamil Nadu,Rural Road,Fair,7,2,2020-01-01,2020,2.32
+Karnataka,State Highway,Fair,5,2,2020-07-26,2020,9.18
+Madhya Pradesh,State Highway,Poor,14,1,2021-06-17,2021,2.76
+Kerala,District Road,Fair,6,2,2018-08-03,2018,3.94
+Rajasthan,National Highway,Excellent,5,4,2020-09-30,2020,1.54
+Uttar Pradesh,District Road,Very Poor,15,0,2022-12-04,2022,4.42
+Madhya Pradesh,National Highway,Very Poor,18,0,2022-08-29,2022,9.82
+Tamil Nadu,Rural Road,Fair,7,2,2020-12-28,2020,2.86
+Andhra Pradesh,Rural Road,Poor,15,1,2020-01-11,2020,5.33
+Kerala,State Highway,Excellent,6,4,2020-04-06,2020,7.76
+Rajasthan,State Highway,Excellent,3,4,2019-05-13,2019,3.54
+Kerala,National Highway,Good,6,3,2022-09-27,2022,1.71
+Karnataka,District Road,Very Poor,17,0,2018-09-20,2018,2.66
+Tamil Nadu,State Highway,Poor,12,1,2021-04-22,2021,8.41
+Rajasthan,Rural Road,Excellent,1,4,2021-12-26,2021,6.11
+Rajasthan,District Road,Good,3,3,2019-12-31,2019,4.58
+Karnataka,State Highway,Very Poor,18,0,2020-12-20,2020,2.11
+Andhra Pradesh,State Highway,Very Poor,19,0,2018-12-17,2018,7.81
+Andhra Pradesh,National Highway,Very Poor,18,0,2018-10-16,2018,7.55
+Tamil Nadu,National Highway,Very Poor,16,0,2018-07-14,2018,5.07
+Madhya Pradesh,National Highway,Fair,9,2,2018-01-16,2018,5.82
+West Bengal,National Highway,Very Poor,16,0,2021-11-26,2021,6.31
+Tamil Nadu,Rural Road,Very Poor,17,0,2021-12-12,2021,6.29
+Rajasthan,District Road,Excellent,6,4,2018-06-01,2018,7.74
+West Bengal,National Highway,Very Poor,15,0,2022-06-10,2022,8.4
+Kerala,District Road,Very Poor,16,0,2018-04-12,2018,8.45
+Tamil Nadu,District Road,Good,6,3,2018-04-26,2018,4.64
+Kerala,National Highway,Very Poor,15,0,2020-05-30,2020,9.68
+Rajasthan,National Highway,Good,6,3,2022-06-13,2022,2.05
+Rajasthan,Rural Road,Fair,9,2,2020-03-03,2020,1.62
+Karnataka,District Road,Poor,14,1,2019-11-07,2019,9.13
+Madhya Pradesh,State Highway,Fair,5,2,2020-01-03,2020,8.61
+Madhya Pradesh,District Road,Poor,11,1,2022-12-20,2022,4.09
+Uttar Pradesh,National Highway,Fair,10,2,2022-06-27,2022,6.89
+Gujarat,State Highway,Fair,7,2,2022-01-18,2022,7.65
+Tamil Nadu,National Highway,Excellent,5,4,2021-09-23,2021,8.56
+Gujarat,Rural Road,Fair,10,2,2020-12-21,2020,7.16
+Karnataka,Rural Road,Excellent,6,4,2018-07-02,2018,9.28
+Madhya Pradesh,National Highway,Fair,9,2,2019-05-03,2019,4.12
+Madhya Pradesh,District Road,Fair,10,2,2022-03-15,2022,6.43
+Maharashtra,State Highway,Good,2,3,2019-01-01,2019,7.83
+Madhya Pradesh,Rural Road,Good,4,3,2020-01-20,2020,5.23
+Maharashtra,District Road,Good,5,3,2020-11-15,2020,5.45
+Madhya Pradesh,National Highway,Excellent,6,4,2020-06-16,2020,9.63
+Kerala,District Road,Very Poor,20,0,2018-08-07,2018,2.08
+Karnataka,State Highway,Fair,5,2,2020-02-04,2020,6.22
+Andhra Pradesh,District Road,Fair,9,2,2018-06-05,2018,1.79
+Karnataka,Rural Road,Very Poor,17,0,2022-04-29,2022,3.77
+Andhra Pradesh,National Highway,Excellent,6,4,2021-07-28,2021,8.88
+Madhya Pradesh,National Highway,Excellent,6,4,2021-02-16,2021,5.88
+Karnataka,State Highway,Very Poor,20,0,2018-05-01,2018,4.9
+Rajasthan,State Highway,Fair,10,2,2019-02-17,2019,8.91
+Tamil Nadu,District Road,Very Poor,18,0,2021-08-02,2021,3.9
+Karnataka,National Highway,Fair,10,2,2019-05-10,2019,1.36
+Gujarat,State Highway,Excellent,5,4,2018-11-12,2018,6.63
+Gujarat,District Road,Fair,8,2,2018-08-12,2018,1.97
+Gujarat,National Highway,Excellent,1,4,2020-09-03,2020,8.64
+Uttar Pradesh,State Highway,Poor,11,1,2020-03-06,2020,7.35
+Tamil Nadu,District Road,Fair,5,2,2021-07-31,2021,9.45
+Kerala,District Road,Poor,10,1,2022-07-16,2022,6.04
+Gujarat,Rural Road,Excellent,3,4,2021-07-07,2021,3.16
+Uttar Pradesh,Rural Road,Very Poor,16,0,2019-11-03,2019,5.34
+Gujarat,State Highway,Fair,6,2,2019-05-30,2019,8.18
+Rajasthan,National Highway,Excellent,2,4,2021-08-09,2021,4.24
+Rajasthan,State Highway,Fair,7,2,2021-07-26,2021,9.69
+Karnataka,National Highway,Excellent,2,4,2018-01-04,2018,4.14
+West Bengal,District Road,Poor,13,1,2018-09-23,2018,5.9
+Uttar Pradesh,State Highway,Good,4,3,2020-05-30,2020,7.81
+Rajasthan,State Highway,Poor,10,1,2018-08-07,2018,2.76
+Tamil Nadu,State Highway,Excellent,6,4,2018-03-05,2018,6.71
+Uttar Pradesh,State Highway,Poor,12,1,2020-10-02,2020,8.47
+Uttar Pradesh,National Highway,Fair,5,2,2019-12-10,2019,4.54
+Karnataka,Rural Road,Excellent,3,4,2019-05-02,2019,2.97
+Kerala,Rural Road,Poor,14,1,2022-09-08,2022,8.57
+Rajasthan,State Highway,Fair,10,2,2022-06-29,2022,2.93
+Andhra Pradesh,National Highway,Poor,15,1,2021-11-27,2021,3.82
+Karnataka,National Highway,Poor,15,1,2020-01-04,2020,3.51
+Uttar Pradesh,State Highway,Excellent,6,4,2018-05-19,2018,6.39
+Rajasthan,National Highway,Fair,8,2,2021-01-02,2021,3.68
+Gujarat,Rural Road,Fair,10,2,2020-09-23,2020,1.45
+Madhya Pradesh,Rural Road,Very Poor,17,0,2021-05-17,2021,1.84
+Tamil Nadu,District Road,Excellent,5,4,2021-02-20,2021,4.44
+Karnataka,Rural Road,Very Poor,17,0,2019-06-21,2019,8.94
+Gujarat,State Highway,Excellent,4,4,2020-06-10,2020,1.51
+West Bengal,State Highway,Very Poor,16,0,2018-03-26,2018,9.02
+Andhra Pradesh,State Highway,Very Poor,20,0,2021-02-24,2021,8.29
+Uttar Pradesh,Rural Road,Good,2,3,2021-03-19,2021,9.25
+Kerala,State Highway,Very Poor,17,0,2018-03-21,2018,4.4
+Maharashtra,State Highway,Excellent,2,4,2021-01-11,2021,9.05
+Uttar Pradesh,State Highway,Poor,11,1,2020-01-22,2020,8.6
+Rajasthan,National Highway,Good,5,3,2020-11-25,2020,5.34
+Uttar Pradesh,National Highway,Fair,7,2,2022-07-17,2022,7.41
+Uttar Pradesh,State Highway,Excellent,5,4,2019-04-02,2019,2.12
+Uttar Pradesh,State Highway,Very Poor,17,0,2019-06-14,2019,5.03
+Tamil Nadu,State Highway,Fair,7,2,2020-03-18,2020,8.92
+Andhra Pradesh,State Highway,Excellent,3,4,2019-10-28,2019,1.47
+Gujarat,State Highway,Excellent,5,4,2021-04-04,2021,3.01
+Karnataka,Rural Road,Good,7,3,2022-12-31,2022,3.44
+Tamil Nadu,Rural Road,Poor,14,1,2021-11-07,2021,2.21
+Tamil Nadu,Rural Road,Poor,13,1,2018-03-10,2018,6.73
+Maharashtra,Rural Road,Fair,6,2,2021-07-16,2021,4.03
+Andhra Pradesh,State Highway,Very Poor,19,0,2018-12-31,2018,3.54
+Madhya Pradesh,State Highway,Good,6,3,2022-10-05,2022,4.65
+Andhra Pradesh,District Road,Fair,6,2,2018-05-09,2018,9.68
+Andhra Pradesh,State Highway,Fair,10,2,2019-04-13,2019,9.54
+West Bengal,National Highway,Excellent,4,4,2022-05-30,2022,4.37
+Karnataka,National Highway,Fair,7,2,2021-03-09,2021,9.69
+Tamil Nadu,National Highway,Excellent,1,4,2019-04-04,2019,5.91
+Kerala,National Highway,Good,4,3,2021-06-05,2021,4.19
+Gujarat,National Highway,Excellent,1,4,2021-09-07,2021,2.9
+Tamil Nadu,State Highway,Fair,6,2,2020-05-07,2020,8.7
+Rajasthan,State Highway,Excellent,6,4,2021-11-09,2021,7.13
+Uttar Pradesh,Rural Road,Poor,10,1,2019-03-21,2019,7.8
+Maharashtra,State Highway,Fair,7,2,2018-06-02,2018,7.44
+Maharashtra,National Highway,Fair,10,2,2020-04-21,2020,7.6
+Gujarat,Rural Road,Very Poor,18,0,2021-04-14,2021,4.41
+Gujarat,Rural Road,Fair,6,2,2019-07-30,2019,9.48
+Uttar Pradesh,District Road,Very Poor,18,0,2020-09-22,2020,7.26
+Tamil Nadu,Rural Road,Fair,8,2,2021-12-06,2021,3.73
+Maharashtra,State Highway,Fair,5,2,2018-12-17,2018,8.14
+Maharashtra,Rural Road,Good,7,3,2021-01-14,2021,2.71
+Rajasthan,Rural Road,Excellent,2,4,2019-05-02,2019,1.85
+Gujarat,State Highway,Excellent,4,4,2021-03-15,2021,3.66
+Rajasthan,District Road,Good,2,3,2018-06-25,2018,1.44
+Madhya Pradesh,Rural Road,Excellent,5,4,2018-06-03,2018,1.61
+Madhya Pradesh,State Highway,Very Poor,20,0,2019-07-09,2019,4.31
+Andhra Pradesh,National Highway,Excellent,1,4,2021-04-12,2021,1.43
+Gujarat,Rural Road,Excellent,1,4,2019-03-14,2019,1.72
+Rajasthan,Rural Road,Very Poor,18,0,2022-09-20,2022,7.07
+Uttar Pradesh,National Highway,Fair,7,2,2018-05-05,2018,3.17
+Rajasthan,District Road,Very Poor,15,0,2019-06-16,2019,1.74
+Maharashtra,National Highway,Fair,6,2,2021-01-21,2021,7.64
+Karnataka,Rural Road,Very Poor,20,0,2022-10-24,2022,5.52
+Uttar Pradesh,State Highway,Poor,15,1,2019-08-12,2019,6.22
+Maharashtra,National Highway,Fair,9,2,2018-11-23,2018,4.37
+Karnataka,State Highway,Good,7,3,2022-05-12,2022,1.37
+Maharashtra,National Highway,Poor,10,1,2019-11-09,2019,1.93
+Andhra Pradesh,National Highway,Fair,9,2,2018-01-28,2018,8.77
+Rajasthan,National Highway,Very Poor,16,0,2020-01-04,2020,3.24
+Rajasthan,National Highway,Good,4,3,2019-10-08,2019,9.3
+Gujarat,State Highway,Poor,15,1,2022-08-12,2022,8.31
+Maharashtra,District Road,Fair,5,2,2020-12-08,2020,4.17
+Rajasthan,District Road,Fair,10,2,2019-07-09,2019,4.14
+Andhra Pradesh,National Highway,Very Poor,17,0,2022-12-17,2022,3.55
+Andhra Pradesh,Rural Road,Excellent,4,4,2021-06-16,2021,9.28
+Tamil Nadu,District Road,Excellent,1,4,2020-12-25,2020,1.1
+Madhya Pradesh,State Highway,Fair,6,2,2020-02-03,2020,4.33
+West Bengal,Rural Road,Fair,5,2,2021-12-20,2021,4.62
+Karnataka,National Highway,Very Poor,15,0,2020-02-07,2020,7.45
+Karnataka,National Highway,Fair,10,2,2019-01-24,2019,2.15
+Andhra Pradesh,National Highway,Poor,14,1,2022-04-02,2022,1.17
+Maharashtra,State Highway,Very Poor,19,0,2019-07-03,2019,5.28
+Rajasthan,State Highway,Excellent,6,4,2022-09-03,2022,7.24
+Andhra Pradesh,District Road,Good,6,3,2022-11-13,2022,4.16
+Karnataka,State Highway,Excellent,3,4,2021-10-21,2021,4.6
+Maharashtra,Rural Road,Excellent,6,4,2022-03-11,2022,8.33
+Gujarat,State Highway,Excellent,6,4,2019-09-16,2019,7.76
+Maharashtra,State Highway,Very Poor,18,0,2018-02-01,2018,9.96
+Maharashtra,National Highway,Good,3,3,2019-04-28,2019,7.55
+Rajasthan,District Road,Very Poor,17,0,2022-02-26,2022,8.16
+Karnataka,National Highway,Very Poor,19,0,2020-11-05,2020,6.36
+Maharashtra,Rural Road,Good,6,3,2020-02-13,2020,5.3
+Karnataka,State Highway,Excellent,4,4,2022-07-02,2022,1.07
+Madhya Pradesh,State Highway,Fair,6,2,2021-11-23,2021,3.51
+Uttar Pradesh,National Highway,Very Poor,18,0,2022-05-31,2022,5.45
+Andhra Pradesh,Rural Road,Fair,8,2,2018-06-15,2018,9.87
+Maharashtra,State Highway,Poor,14,1,2018-04-20,2018,8.45
+Kerala,State Highway,Good,3,3,2022-10-12,2022,5.97
+West Bengal,National Highway,Fair,7,2,2019-10-05,2019,1.47
+Kerala,National Highway,Fair,10,2,2022-08-29,2022,6.1
+Karnataka,District Road,Excellent,4,4,2020-04-08,2020,7.18
+Maharashtra,District Road,Good,3,3,2018-11-09,2018,6.58
+Uttar Pradesh,Rural Road,Fair,9,2,2019-10-24,2019,8.36
+Rajasthan,State Highway,Good,7,3,2020-06-30,2020,6.31
+Karnataka,Rural Road,Excellent,4,4,2022-04-10,2022,7.78
+West Bengal,National Highway,Excellent,4,4,2022-10-30,2022,6.32
+Andhra Pradesh,National Highway,Fair,7,2,2018-07-09,2018,8.7
+Madhya Pradesh,State Highway,Poor,12,1,2020-02-14,2020,5.45
+West Bengal,Rural Road,Fair,7,2,2021-01-17,2021,9.75
+Uttar Pradesh,Rural Road,Poor,15,1,2022-06-13,2022,9.21
+Karnataka,District Road,Fair,5,2,2019-06-18,2019,6.95
+Gujarat,State Highway,Poor,11,1,2018-05-22,2018,4.42
+Karnataka,National Highway,Poor,15,1,2022-10-16,2022,5.56
+Madhya Pradesh,State Highway,Poor,15,1,2020-12-06,2020,6.96
+Kerala,District Road,Excellent,2,4,2019-03-18,2019,2.71
+Kerala,National Highway,Fair,6,2,2020-02-05,2020,5.48
+Karnataka,District Road,Good,6,3,2019-01-15,2019,1.8
+Tamil Nadu,National Highway,Excellent,3,4,2019-05-04,2019,6.24
+Madhya Pradesh,State Highway,Very Poor,18,0,2022-02-17,2022,4.98
+Andhra Pradesh,State Highway,Excellent,3,4,2019-09-08,2019,6.16
+Rajasthan,National Highway,Good,2,3,2019-07-14,2019,9.29
+Gujarat,National Highway,Good,4,3,2022-07-10,2022,4.91
+Rajasthan,District Road,Fair,6,2,2018-01-31,2018,4.92
+Karnataka,National Highway,Good,5,3,2019-05-29,2019,6.24
+Uttar Pradesh,State Highway,Very Poor,19,0,2022-04-24,2022,2.86
+Madhya Pradesh,District Road,Very Poor,17,0,2020-09-07,2020,3.8
+Kerala,District Road,Poor,10,1,2021-11-11,2021,4.82
+Uttar Pradesh,National Highway,Very Poor,15,0,2020-05-02,2020,2.57
+Gujarat,State Highway,Excellent,3,4,2019-02-24,2019,4.66
+Andhra Pradesh,Rural Road,Poor,13,1,2021-12-31,2021,6.21
+Rajasthan,National Highway,Fair,5,2,2021-08-16,2021,2.96
+Kerala,National Highway,Good,2,3,2020-10-24,2020,2.11
+Uttar Pradesh,State Highway,Very Poor,19,0,2021-07-03,2021,1.47
+Madhya Pradesh,District Road,Good,2,3,2022-08-17,2022,8.93
+Karnataka,National Highway,Excellent,5,4,2021-06-05,2021,9.52
+Kerala,National Highway,Poor,14,1,2020-02-24,2020,6.69
+Andhra Pradesh,National Highway,Excellent,2,4,2018-12-18,2018,3.16
+Uttar Pradesh,District Road,Poor,12,1,2018-05-28,2018,6.38
+Maharashtra,District Road,Poor,10,1,2021-07-21,2021,3.27
+Tamil Nadu,District Road,Poor,14,1,2021-06-09,2021,9.5
+Karnataka,National Highway,Very Poor,15,0,2022-09-07,2022,4.41
+Andhra Pradesh,National Highway,Poor,14,1,2018-03-07,2018,1.04
+Rajasthan,State Highway,Good,6,3,2019-05-21,2019,5.61
+Andhra Pradesh,State Highway,Fair,8,2,2020-10-23,2020,5.15
+Rajasthan,Rural Road,Poor,12,1,2022-03-18,2022,9.29
+Madhya Pradesh,Rural Road,Excellent,4,4,2021-12-25,2021,1.18
+Uttar Pradesh,Rural Road,Very Poor,19,0,2022-05-22,2022,7.39
+Uttar Pradesh,District Road,Excellent,3,4,2021-12-08,2021,9.77
+Madhya Pradesh,District Road,Fair,6,2,2020-09-01,2020,5.73
+Andhra Pradesh,Rural Road,Excellent,5,4,2021-03-31,2021,6.25
+Uttar Pradesh,Rural Road,Good,2,3,2018-11-07,2018,2.65
+Kerala,State Highway,Fair,6,2,2021-09-16,2021,3.37
+Gujarat,Rural Road,Fair,10,2,2022-07-04,2022,8.35
+Karnataka,Rural Road,Good,4,3,2018-06-11,2018,4.09
+West Bengal,Rural Road,Poor,11,1,2022-12-24,2022,4.98
+Andhra Pradesh,State Highway,Poor,11,1,2018-08-18,2018,3.21
+Uttar Pradesh,State Highway,Excellent,1,4,2019-04-12,2019,4.56
+Madhya Pradesh,National Highway,Excellent,6,4,2021-12-14,2021,4.01
+Madhya Pradesh,National Highway,Poor,10,1,2021-06-27,2021,2.13
+Tamil Nadu,National Highway,Very Poor,15,0,2022-02-13,2022,7.55
+Madhya Pradesh,District Road,Good,4,3,2019-12-04,2019,6.29
+Madhya Pradesh,National Highway,Good,7,3,2021-08-20,2021,7.29
+Maharashtra,Rural Road,Excellent,3,4,2020-11-08,2020,5.21
+Tamil Nadu,National Highway,Excellent,5,4,2020-09-27,2020,3.6
+West Bengal,National Highway,Poor,14,1,2020-04-04,2020,9.75
+Rajasthan,District Road,Excellent,6,4,2020-12-29,2020,7.39
+Karnataka,State Highway,Very Poor,17,0,2018-11-07,2018,8.98
+Uttar Pradesh,District Road,Good,2,3,2020-10-09,2020,7.29
+Tamil Nadu,District Road,Poor,10,1,2022-04-06,2022,8.47
+Maharashtra,National Highway,Good,2,3,2020-07-30,2020,1.23
+West Bengal,State Highway,Excellent,1,4,2022-06-19,2022,1.35
+Madhya Pradesh,District Road,Very Poor,17,0,2020-11-24,2020,3.47
+West Bengal,State Highway,Good,4,3,2018-10-16,2018,6.57
+Maharashtra,National Highway,Very Poor,18,0,2018-04-20,2018,5.45
+Maharashtra,District Road,Very Poor,20,0,2022-05-11,2022,2.81
+Rajasthan,State Highway,Fair,10,2,2019-12-14,2019,9.09
+Andhra Pradesh,District Road,Fair,10,2,2022-05-27,2022,6.56
+Maharashtra,National Highway,Excellent,4,4,2022-01-07,2022,8.48
+Kerala,State Highway,Poor,14,1,2019-05-03,2019,8.93
+Gujarat,District Road,Poor,13,1,2021-09-01,2021,8.67
+Andhra Pradesh,State Highway,Excellent,1,4,2019-01-26,2019,1.88
+Gujarat,National Highway,Very Poor,19,0,2018-09-20,2018,2.85
+Andhra Pradesh,District Road,Excellent,5,4,2018-11-17,2018,4.48
+West Bengal,State Highway,Excellent,6,4,2018-02-03,2018,4.35
+Madhya Pradesh,District Road,Very Poor,15,0,2020-03-05,2020,1.45
+Karnataka,State Highway,Good,6,3,2018-12-27,2018,2.3
+West Bengal,State Highway,Excellent,5,4,2022-03-06,2022,1.76
+Tamil Nadu,National Highway,Poor,11,1,2021-09-21,2021,3.62
+Rajasthan,Rural Road,Poor,13,1,2021-07-21,2021,5.97
+Madhya Pradesh,Rural Road,Very Poor,20,0,2018-06-21,2018,3.12
+Maharashtra,District Road,Poor,13,1,2021-06-15,2021,6.45
+Rajasthan,District Road,Poor,14,1,2018-05-21,2018,5.39
+Madhya Pradesh,Rural Road,Very Poor,16,0,2019-05-10,2019,7.8
+Tamil Nadu,National Highway,Fair,7,2,2019-05-29,2019,4.36
+Maharashtra,National Highway,Poor,13,1,2019-01-21,2019,4.75
+West Bengal,State Highway,Very Poor,15,0,2019-01-04,2019,8.48
+Rajasthan,District Road,Very Poor,19,0,2022-07-30,2022,8.15
+Madhya Pradesh,State Highway,Fair,5,2,2018-09-04,2018,9.35
+Tamil Nadu,National Highway,Excellent,6,4,2019-02-25,2019,2.08
+Gujarat,State Highway,Excellent,3,4,2021-07-20,2021,4.94
+Uttar Pradesh,District Road,Good,3,3,2019-08-29,2019,4.03
+Tamil Nadu,District Road,Poor,14,1,2018-03-04,2018,8.85
+Andhra Pradesh,District Road,Very Poor,15,0,2022-02-27,2022,9.04
+Karnataka,Rural Road,Very Poor,17,0,2020-01-10,2020,9.81
+Uttar Pradesh,State Highway,Very Poor,20,0,2019-09-16,2019,6.32
+Uttar Pradesh,State Highway,Excellent,6,4,2019-11-23,2019,4.95
+Gujarat,National Highway,Poor,15,1,2019-10-10,2019,5.22
+Rajasthan,State Highway,Fair,8,2,2019-11-08,2019,4.21
+Madhya Pradesh,District Road,Very Poor,18,0,2022-03-22,2022,3.33
+Andhra Pradesh,District Road,Fair,7,2,2022-01-10,2022,1.02
+Gujarat,National Highway,Excellent,5,4,2021-01-13,2021,7.83
+Kerala,National Highway,Good,5,3,2020-10-04,2020,8.7
+Tamil Nadu,National Highway,Good,6,3,2018-02-06,2018,7.68
+Tamil Nadu,State Highway,Very Poor,19,0,2022-05-27,2022,3.15
+Tamil Nadu,Rural Road,Fair,10,2,2021-01-26,2021,1.38
+Kerala,National Highway,Excellent,3,4,2021-03-01,2021,5.98
+Kerala,District Road,Good,6,3,2019-05-30,2019,1.02
+Uttar Pradesh,National Highway,Poor,15,1,2018-01-16,2018,9.41
+Tamil Nadu,State Highway,Fair,9,2,2018-07-11,2018,6.46
+Tamil Nadu,Rural Road,Poor,15,1,2019-03-21,2019,4.41
+West Bengal,Rural Road,Poor,13,1,2018-07-01,2018,6.63
+Rajasthan,National Highway,Good,4,3,2018-02-14,2018,7.01
+Tamil Nadu,Rural Road,Poor,13,1,2018-08-03,2018,3.59
+Kerala,District Road,Excellent,2,4,2018-03-15,2018,2.33
+Andhra Pradesh,Rural Road,Very Poor,20,0,2019-05-16,2019,1.74
+Karnataka,National Highway,Fair,10,2,2022-02-10,2022,7.63
+Karnataka,State Highway,Excellent,5,4,2018-06-15,2018,1.17
+Maharashtra,Rural Road,Good,5,3,2021-11-29,2021,4.79
+West Bengal,National Highway,Good,7,3,2022-02-19,2022,3.32
+Gujarat,District Road,Fair,9,2,2022-09-28,2022,2.3
+Uttar Pradesh,District Road,Good,5,3,2020-08-20,2020,6.55
+Karnataka,State Highway,Good,4,3,2021-10-28,2021,4.94
+West Bengal,Rural Road,Fair,7,2,2019-06-30,2019,6.28
+West Bengal,State Highway,Very Poor,18,0,2018-07-26,2018,3.91
+West Bengal,District Road,Poor,15,1,2021-04-16,2021,3.28
+Madhya Pradesh,Rural Road,Poor,10,1,2018-05-27,2018,9.35
+Karnataka,State Highway,Very Poor,16,0,2019-08-11,2019,6.45
+Andhra Pradesh,State Highway,Fair,7,2,2018-02-05,2018,4.27
+Rajasthan,National Highway,Excellent,5,4,2022-02-24,2022,8.16
+West Bengal,Rural Road,Poor,13,1,2021-01-08,2021,1.69
+Maharashtra,State Highway,Good,2,3,2018-05-29,2018,2.97
+Madhya Pradesh,Rural Road,Good,5,3,2022-07-04,2022,8.69
+Uttar Pradesh,District Road,Poor,13,1,2019-12-30,2019,3.36
+Maharashtra,State Highway,Excellent,6,4,2022-02-19,2022,7.38
+Uttar Pradesh,District Road,Fair,8,2,2019-05-30,2019,4.77
+Maharashtra,National Highway,Very Poor,18,0,2020-07-11,2020,9.46
+Karnataka,State Highway,Poor,13,1,2020-06-15,2020,6.96
+Maharashtra,National Highway,Excellent,3,4,2021-12-10,2021,9.45
+Gujarat,District Road,Good,3,3,2018-07-21,2018,1.58
+West Bengal,Rural Road,Excellent,1,4,2022-08-13,2022,9.51
+Andhra Pradesh,District Road,Poor,13,1,2022-12-26,2022,2.12
+Tamil Nadu,Rural Road,Fair,5,2,2022-09-06,2022,5.14
+Karnataka,Rural Road,Excellent,6,4,2019-05-20,2019,6.69
+Andhra Pradesh,District Road,Poor,11,1,2021-10-03,2021,5.38
+Uttar Pradesh,State Highway,Excellent,3,4,2019-09-01,2019,7.53
+Maharashtra,National Highway,Excellent,3,4,2021-05-16,2021,3.89
+West Bengal,National Highway,Poor,11,1,2020-07-07,2020,8.35
+Gujarat,State Highway,Excellent,2,4,2020-11-29,2020,7.18
+West Bengal,District Road,Very Poor,20,0,2020-07-01,2020,9.77
+Maharashtra,District Road,Very Poor,15,0,2022-05-11,2022,6.17
+Madhya Pradesh,State Highway,Fair,8,2,2022-11-15,2022,2.76
+Kerala,District Road,Good,7,3,2022-04-13,2022,8.6
+Karnataka,District Road,Fair,9,2,2018-11-29,2018,6.15
+Andhra Pradesh,District Road,Very Poor,17,0,2020-11-10,2020,9.01
+Madhya Pradesh,State Highway,Very Poor,18,0,2019-06-18,2019,3.91
+Tamil Nadu,State Highway,Excellent,5,4,2019-05-26,2019,7.95
+Andhra Pradesh,Rural Road,Very Poor,17,0,2018-10-29,2018,9.54
+Karnataka,Rural Road,Fair,5,2,2019-06-05,2019,2.16
+Tamil Nadu,District Road,Fair,8,2,2018-12-20,2018,8.51
+Karnataka,Rural Road,Excellent,1,4,2018-11-04,2018,8.16
+Maharashtra,District Road,Poor,11,1,2018-01-08,2018,9.33
+Kerala,National Highway,Poor,14,1,2021-11-05,2021,9.82
+Tamil Nadu,Rural Road,Excellent,4,4,2020-11-23,2020,2.47
+Karnataka,Rural Road,Good,3,3,2018-01-18,2018,1.75
+Karnataka,State Highway,Fair,5,2,2019-04-01,2019,4.71
+West Bengal,State Highway,Poor,10,1,2020-03-06,2020,5.44
+Andhra Pradesh,State Highway,Very Poor,20,0,2020-08-07,2020,6.4
+Gujarat,State Highway,Very Poor,18,0,2019-02-18,2019,3.41
+West Bengal,National Highway,Fair,7,2,2020-11-29,2020,6.3
+Gujarat,District Road,Fair,9,2,2018-10-06,2018,6.73
+Karnataka,National Highway,Very Poor,19,0,2020-08-01,2020,7.4
+Kerala,District Road,Poor,10,1,2018-12-12,2018,6.1
+Tamil Nadu,District Road,Excellent,6,4,2020-07-02,2020,3.2
+Andhra Pradesh,District Road,Excellent,6,4,2022-01-10,2022,3.85
+Madhya Pradesh,State Highway,Good,7,3,2022-03-06,2022,3.88
+Maharashtra,District Road,Very Poor,18,0,2021-12-04,2021,6.6
+Uttar Pradesh,State Highway,Good,6,3,2019-05-30,2019,5.47
+Gujarat,District Road,Fair,8,2,2018-10-06,2018,6.89
+Rajasthan,District Road,Poor,11,1,2021-01-01,2021,5.97
+Madhya Pradesh,National Highway,Excellent,4,4,2018-02-02,2018,6.74
+West Bengal,District Road,Very Poor,15,0,2021-11-30,2021,8.31
+Madhya Pradesh,Rural Road,Very Poor,17,0,2018-08-20,2018,4.64
+Uttar Pradesh,State Highway,Excellent,3,4,2021-01-20,2021,5.6
+Gujarat,District Road,Poor,12,1,2020-11-18,2020,3.48
+Karnataka,District Road,Good,6,3,2019-03-10,2019,7.3
+Kerala,National Highway,Poor,14,1,2019-08-07,2019,8.46
+Andhra Pradesh,State Highway,Good,4,3,2020-04-11,2020,6.44
+West Bengal,District Road,Excellent,1,4,2020-06-19,2020,9.06
+Karnataka,District Road,Fair,5,2,2020-08-10,2020,1.3
+Maharashtra,State Highway,Poor,13,1,2021-01-02,2021,4.56
+Rajasthan,State Highway,Fair,8,2,2021-05-01,2021,8.64
+Kerala,National Highway,Very Poor,19,0,2021-10-15,2021,2.89
+Madhya Pradesh,District Road,Excellent,4,4,2018-01-28,2018,3.41
+Gujarat,State Highway,Poor,11,1,2019-08-24,2019,8.82
+Rajasthan,State Highway,Fair,8,2,2019-01-26,2019,9.58
+Andhra Pradesh,State Highway,Excellent,5,4,2022-09-23,2022,1.18
+Madhya Pradesh,District Road,Excellent,2,4,2020-04-10,2020,4.32
+Maharashtra,National Highway,Excellent,4,4,2018-03-03,2018,7.85
+Tamil Nadu,District Road,Fair,7,2,2020-04-18,2020,9.61
+Madhya Pradesh,Rural Road,Fair,10,2,2022-01-11,2022,3.58
+West Bengal,Rural Road,Good,4,3,2021-05-25,2021,2.65
+Karnataka,District Road,Poor,11,1,2021-07-30,2021,8.07
+West Bengal,National Highway,Good,2,3,2019-04-19,2019,3.7
+Rajasthan,National Highway,Fair,10,2,2019-09-14,2019,8.54
+Karnataka,State Highway,Excellent,3,4,2021-06-17,2021,8.91
+Andhra Pradesh,District Road,Excellent,5,4,2022-09-23,2022,7.24
+Maharashtra,District Road,Excellent,2,4,2020-06-05,2020,4.96
+Rajasthan,District Road,Poor,15,1,2019-12-04,2019,4.06
+Uttar Pradesh,Rural Road,Fair,5,2,2019-09-14,2019,2.29
+Rajasthan,State Highway,Good,6,3,2021-04-02,2021,3.41
+Maharashtra,National Highway,Poor,13,1,2019-01-13,2019,9.11
+Kerala,Rural Road,Poor,13,1,2019-09-12,2019,8.11
+Kerala,Rural Road,Very Poor,18,0,2020-10-03,2020,8.05
+Kerala,Rural Road,Fair,5,2,2022-06-24,2022,3.23
+Rajasthan,State Highway,Fair,10,2,2020-04-24,2020,9.1
+Karnataka,National Highway,Good,2,3,2022-12-14,2022,7.15
+Maharashtra,State Highway,Poor,13,1,2019-11-28,2019,6.96
+Karnataka,Rural Road,Poor,15,1,2021-04-16,2021,7.62
+Uttar Pradesh,National Highway,Excellent,3,4,2019-10-18,2019,2.74
+Tamil Nadu,National Highway,Fair,10,2,2020-11-19,2020,3.38
+Rajasthan,National Highway,Fair,7,2,2020-05-22,2020,1.32
+Kerala,State Highway,Poor,12,1,2022-03-25,2022,8.73
+West Bengal,State Highway,Poor,13,1,2021-10-31,2021,1.52
+Kerala,State Highway,Very Poor,17,0,2020-05-17,2020,6.52
+Maharashtra,State Highway,Fair,8,2,2018-08-24,2018,4.26
+Uttar Pradesh,District Road,Very Poor,19,0,2021-06-15,2021,4.41
+Andhra Pradesh,National Highway,Poor,15,1,2018-01-11,2018,8.11
+Tamil Nadu,State Highway,Good,6,3,2019-06-11,2019,8.29
+Uttar Pradesh,Rural Road,Fair,10,2,2019-01-18,2019,1.04
+West Bengal,District Road,Very Poor,15,0,2022-12-08,2022,7.31
+West Bengal,State Highway,Fair,9,2,2019-12-20,2019,6.43
+Uttar Pradesh,District Road,Good,5,3,2021-08-31,2021,7.8
+Kerala,State Highway,Excellent,1,4,2021-12-24,2021,7.13
+Gujarat,Rural Road,Excellent,3,4,2022-10-30,2022,9.2
+Kerala,District Road,Good,6,3,2022-05-09,2022,5.82
+Gujarat,State Highway,Fair,8,2,2019-08-27,2019,8.76
+Andhra Pradesh,District Road,Good,2,3,2020-01-31,2020,6.83
+Gujarat,State Highway,Good,5,3,2020-03-03,2020,5.47
+Rajasthan,Rural Road,Excellent,1,4,2022-12-09,2022,6.3
+Madhya Pradesh,State Highway,Excellent,5,4,2021-06-22,2021,7.17
+Uttar Pradesh,National Highway,Good,6,3,2019-08-21,2019,9.9
+Karnataka,National Highway,Very Poor,15,0,2021-09-14,2021,4.39
+Uttar Pradesh,State Highway,Poor,15,1,2018-08-07,2018,2.11
+Andhra Pradesh,Rural Road,Poor,13,1,2018-06-21,2018,4.57
+Kerala,District Road,Excellent,3,4,2021-01-07,2021,5.32
+Karnataka,State Highway,Fair,9,2,2022-09-03,2022,6.93
+Madhya Pradesh,State Highway,Poor,15,1,2022-09-28,2022,9.84
+Madhya Pradesh,Rural Road,Excellent,4,4,2021-01-26,2021,2.8
+West Bengal,Rural Road,Very Poor,19,0,2021-10-25,2021,8.02
+Kerala,State Highway,Fair,10,2,2019-12-03,2019,8.4
+Karnataka,State Highway,Fair,9,2,2018-01-11,2018,2.14
+Gujarat,National Highway,Excellent,2,4,2019-11-15,2019,6.88
+Rajasthan,Rural Road,Very Poor,15,0,2021-03-17,2021,5.66
+Uttar Pradesh,District Road,Poor,15,1,2022-05-10,2022,8.78
+Uttar Pradesh,State Highway,Fair,9,2,2019-08-29,2019,9.58
+Madhya Pradesh,State Highway,Excellent,1,4,2018-10-04,2018,7.91
+Andhra Pradesh,Rural Road,Poor,10,1,2021-11-25,2021,2.3
+Karnataka,Rural Road,Very Poor,18,0,2018-12-30,2018,2.38
+Gujarat,Rural Road,Very Poor,18,0,2020-11-25,2020,5.48
+Karnataka,District Road,Fair,5,2,2018-07-12,2018,2.7
+Gujarat,National Highway,Fair,6,2,2018-08-02,2018,5.16
+Karnataka,Rural Road,Fair,6,2,2020-12-07,2020,9.09
+Gujarat,National Highway,Excellent,1,4,2019-10-06,2019,6.69
+Kerala,State Highway,Excellent,6,4,2021-06-07,2021,3.65
+Maharashtra,District Road,Good,6,3,2018-01-16,2018,1.47
+Maharashtra,Rural Road,Excellent,1,4,2019-10-17,2019,7.77
+West Bengal,District Road,Good,5,3,2022-02-15,2022,7.06
+Uttar Pradesh,National Highway,Poor,10,1,2021-04-05,2021,4.22
+Madhya Pradesh,Rural Road,Excellent,5,4,2020-11-08,2020,9.42
+Kerala,Rural Road,Poor,13,1,2018-01-23,2018,3.08
+Maharashtra,National Highway,Very Poor,16,0,2022-05-01,2022,9.65
+Andhra Pradesh,State Highway,Fair,7,2,2019-03-17,2019,4.75
+Andhra Pradesh,Rural Road,Excellent,1,4,2020-06-27,2020,2.07
+West Bengal,District Road,Very Poor,17,0,2020-10-01,2020,4.99
+Karnataka,Rural Road,Poor,14,1,2019-12-29,2019,9.37
+Andhra Pradesh,Rural Road,Excellent,4,4,2018-08-03,2018,2.19
+Karnataka,District Road,Very Poor,19,0,2020-09-28,2020,6.63
+Tamil Nadu,Rural Road,Good,4,3,2019-11-24,2019,5.81
+Gujarat,District Road,Poor,11,1,2019-02-27,2019,2.11
+Andhra Pradesh,District Road,Very Poor,17,0,2019-02-28,2019,7.58
+Tamil Nadu,National Highway,Excellent,3,4,2022-05-16,2022,7.14
+Maharashtra,District Road,Excellent,2,4,2021-12-13,2021,8.63
+West Bengal,National Highway,Very Poor,18,0,2019-05-05,2019,9.99
+Rajasthan,National Highway,Excellent,3,4,2022-08-26,2022,9.51
+Tamil Nadu,National Highway,Fair,8,2,2021-05-18,2021,7.21
+Madhya Pradesh,National Highway,Very Poor,15,0,2020-12-23,2020,8.28
+Madhya Pradesh,National Highway,Very Poor,20,0,2018-10-21,2018,2.63
+Gujarat,State Highway,Poor,14,1,2022-03-02,2022,6.49
+Uttar Pradesh,District Road,Good,3,3,2020-01-10,2020,6.7
+Andhra Pradesh,District Road,Good,3,3,2021-09-12,2021,2.04
+Kerala,District Road,Excellent,1,4,2018-05-16,2018,2.84
+Rajasthan,District Road,Fair,10,2,2019-12-17,2019,6.65
+Maharashtra,Rural Road,Very Poor,15,0,2018-03-02,2018,6.3
+Madhya Pradesh,Rural Road,Excellent,6,4,2022-12-25,2022,6.03
+Karnataka,District Road,Poor,13,1,2022-07-23,2022,3.72
+Karnataka,Rural Road,Good,3,3,2020-05-19,2020,3.83
+Andhra Pradesh,Rural Road,Fair,9,2,2019-01-01,2019,7.13
+Rajasthan,District Road,Poor,13,1,2022-05-22,2022,1.96
+Gujarat,District Road,Fair,6,2,2020-07-11,2020,1.32
+West Bengal,Rural Road,Very Poor,18,0,2018-01-16,2018,7.3
+Karnataka,Rural Road,Good,2,3,2019-03-05,2019,7.7
+Uttar Pradesh,State Highway,Very Poor,18,0,2019-04-03,2019,2.18
+West Bengal,District Road,Excellent,4,4,2019-08-13,2019,4.55
+Andhra Pradesh,National Highway,Poor,14,1,2020-05-28,2020,9.0
+Maharashtra,District Road,Poor,13,1,2019-06-01,2019,1.02
+West Bengal,National Highway,Poor,12,1,2022-02-01,2022,6.52
+Kerala,District Road,Very Poor,20,0,2019-07-13,2019,7.99
+Rajasthan,District Road,Very Poor,19,0,2018-10-05,2018,4.29
+Gujarat,National Highway,Poor,15,1,2020-02-13,2020,2.1
+Tamil Nadu,State Highway,Poor,10,1,2022-07-10,2022,1.36
+Uttar Pradesh,District Road,Excellent,5,4,2019-02-03,2019,2.95
+Gujarat,State Highway,Poor,15,1,2019-06-22,2019,9.69
+Andhra Pradesh,State Highway,Excellent,6,4,2020-10-19,2020,7.73
+Gujarat,State Highway,Excellent,4,4,2019-04-02,2019,5.67
+Uttar Pradesh,Rural Road,Good,6,3,2020-02-27,2020,5.98
+Maharashtra,District Road,Good,6,3,2019-11-06,2019,8.75
+Uttar Pradesh,National Highway,Fair,6,2,2021-07-13,2021,7.48
+Madhya Pradesh,State Highway,Poor,10,1,2020-03-25,2020,2.07
+Madhya Pradesh,Rural Road,Good,7,3,2018-02-08,2018,2.84
+Madhya Pradesh,District Road,Fair,7,2,2020-09-13,2020,3.72
+Tamil Nadu,State Highway,Good,6,3,2018-05-22,2018,7.87
+West Bengal,State Highway,Excellent,4,4,2022-12-27,2022,4.61
+Andhra Pradesh,State Highway,Poor,11,1,2020-12-04,2020,6.93
+Tamil Nadu,National Highway,Very Poor,19,0,2020-06-15,2020,5.9
+Andhra Pradesh,Rural Road,Excellent,5,4,2022-09-17,2022,7.1
+Tamil Nadu,Rural Road,Fair,10,2,2018-11-10,2018,1.97
+West Bengal,National Highway,Good,4,3,2019-03-25,2019,8.04
+Andhra Pradesh,State Highway,Excellent,6,4,2022-08-05,2022,9.03
+Tamil Nadu,District Road,Good,6,3,2022-02-08,2022,4.95
+Maharashtra,District Road,Fair,8,2,2020-10-22,2020,1.48
+Rajasthan,National Highway,Very Poor,19,0,2020-09-08,2020,5.3
+Maharashtra,District Road,Poor,13,1,2019-02-24,2019,2.01
+Uttar Pradesh,District Road,Very Poor,18,0,2018-05-26,2018,9.66
+West Bengal,Rural Road,Good,2,3,2019-01-19,2019,8.3
+Gujarat,State Highway,Fair,9,2,2021-03-27,2021,9.4
+Gujarat,Rural Road,Excellent,4,4,2020-05-13,2020,1.99
+Andhra Pradesh,National Highway,Very Poor,20,0,2018-04-14,2018,4.82
+Uttar Pradesh,National Highway,Poor,11,1,2020-12-24,2020,9.9
+Karnataka,State Highway,Poor,10,1,2019-09-26,2019,7.84
+Madhya Pradesh,State Highway,Fair,8,2,2018-02-22,2018,8.51
+West Bengal,State Highway,Fair,6,2,2019-08-07,2019,3.27
+Rajasthan,Rural Road,Excellent,1,4,2020-01-23,2020,9.8
+Kerala,Rural Road,Good,5,3,2019-08-03,2019,9.65
+Kerala,National Highway,Excellent,1,4,2020-10-18,2020,7.5
+Gujarat,State Highway,Good,4,3,2021-09-05,2021,7.41
+Karnataka,District Road,Fair,6,2,2019-08-07,2019,9.76
+Rajasthan,National Highway,Poor,13,1,2020-11-20,2020,6.08
+Tamil Nadu,National Highway,Fair,5,2,2021-08-14,2021,2.56
+Tamil Nadu,District Road,Very Poor,20,0,2020-11-13,2020,8.41
+West Bengal,State Highway,Very Poor,15,0,2018-07-20,2018,4.18
+Uttar Pradesh,State Highway,Excellent,3,4,2020-07-04,2020,8.69
+Kerala,District Road,Very Poor,16,0,2022-02-03,2022,7.83
+Rajasthan,National Highway,Fair,7,2,2019-01-11,2019,8.18
+West Bengal,District Road,Good,3,3,2021-08-09,2021,7.25
+Madhya Pradesh,District Road,Fair,5,2,2019-12-24,2019,8.44
+Maharashtra,State Highway,Good,7,3,2019-05-16,2019,3.26
+Kerala,District Road,Fair,5,2,2021-05-05,2021,9.28
+Uttar Pradesh,Rural Road,Fair,5,2,2021-01-12,2021,4.11
+Maharashtra,National Highway,Poor,15,1,2020-01-11,2020,3.99
+Rajasthan,Rural Road,Good,3,3,2018-08-16,2018,5.42
+Madhya Pradesh,National Highway,Fair,5,2,2019-07-17,2019,3.36
+West Bengal,State Highway,Fair,6,2,2018-11-27,2018,3.15
+West Bengal,State Highway,Excellent,4,4,2018-11-13,2018,8.51
+Kerala,State Highway,Poor,10,1,2022-08-08,2022,3.53
+Tamil Nadu,National Highway,Fair,5,2,2018-08-29,2018,6.85
+Maharashtra,National Highway,Excellent,4,4,2022-03-06,2022,9.07
+Maharashtra,District Road,Good,7,3,2021-05-07,2021,2.73
+Maharashtra,State Highway,Very Poor,19,0,2019-09-06,2019,9.88
+Madhya Pradesh,District Road,Excellent,3,4,2019-02-19,2019,4.5
+Tamil Nadu,Rural Road,Good,5,3,2020-01-01,2020,8.59
+Gujarat,National Highway,Poor,15,1,2022-05-08,2022,4.75
+Rajasthan,District Road,Good,4,3,2018-03-14,2018,5.32
+Andhra Pradesh,District Road,Excellent,3,4,2018-10-16,2018,4.67
+Gujarat,Rural Road,Fair,7,2,2020-04-21,2020,4.49
+Kerala,District Road,Poor,13,1,2022-09-26,2022,1.98
+Maharashtra,Rural Road,Very Poor,16,0,2020-03-07,2020,1.02
+Tamil Nadu,State Highway,Poor,13,1,2020-08-17,2020,7.29
+Maharashtra,District Road,Fair,8,2,2022-04-02,2022,5.46
+Uttar Pradesh,State Highway,Excellent,5,4,2018-05-19,2018,5.52
+Karnataka,District Road,Fair,6,2,2021-03-29,2021,3.02
+Rajasthan,District Road,Poor,13,1,2018-10-04,2018,6.83
+Maharashtra,National Highway,Poor,10,1,2018-10-15,2018,6.28
+Karnataka,State Highway,Excellent,5,4,2021-05-12,2021,5.95
+Kerala,Rural Road,Good,2,3,2021-05-24,2021,7.91
+Madhya Pradesh,Rural Road,Excellent,6,4,2021-04-27,2021,2.06
+Kerala,District Road,Fair,6,2,2018-06-12,2018,7.31
+Gujarat,State Highway,Fair,7,2,2021-03-03,2021,4.31
+Tamil Nadu,State Highway,Fair,5,2,2021-04-14,2021,3.52
+Madhya Pradesh,Rural Road,Good,2,3,2018-02-13,2018,2.57
+Uttar Pradesh,District Road,Fair,8,2,2018-01-20,2018,3.24
+Rajasthan,State Highway,Poor,14,1,2022-09-26,2022,8.74
+Rajasthan,Rural Road,Fair,9,2,2018-12-13,2018,6.92
+Rajasthan,State Highway,Poor,12,1,2020-06-19,2020,9.11
+West Bengal,State Highway,Fair,5,2,2022-04-02,2022,7.91
+Kerala,Rural Road,Fair,5,2,2020-07-27,2020,8.78
+Tamil Nadu,State Highway,Excellent,6,4,2021-05-03,2021,2.22
+Tamil Nadu,National Highway,Very Poor,20,0,2018-06-19,2018,8.17
+Kerala,National Highway,Fair,5,2,2021-01-31,2021,9.22
+Tamil Nadu,State Highway,Fair,9,2,2020-11-30,2020,8.87
+Andhra Pradesh,State Highway,Excellent,5,4,2021-04-01,2021,6.76
+Kerala,Rural Road,Fair,7,2,2019-03-22,2019,5.97
+Karnataka,National Highway,Excellent,3,4,2020-12-14,2020,5.86
+Madhya Pradesh,State Highway,Poor,12,1,2018-03-17,2018,9.79
+Andhra Pradesh,District Road,Fair,5,2,2020-05-30,2020,4.33
+Maharashtra,Rural Road,Very Poor,20,0,2018-08-29,2018,2.02
+Gujarat,Rural Road,Excellent,5,4,2022-01-28,2022,6.83
+Gujarat,Rural Road,Very Poor,19,0,2018-06-06,2018,4.62
+Uttar Pradesh,State Highway,Fair,7,2,2020-11-10,2020,9.7
+Uttar Pradesh,Rural Road,Very Poor,19,0,2020-06-17,2020,4.46
+Tamil Nadu,District Road,Fair,6,2,2020-06-28,2020,1.62
+Madhya Pradesh,National Highway,Poor,13,1,2020-12-17,2020,9.37
+Tamil Nadu,Rural Road,Excellent,1,4,2020-06-08,2020,7.77
+Maharashtra,State Highway,Very Poor,16,0,2019-09-20,2019,1.41
+Uttar Pradesh,Rural Road,Fair,8,2,2021-11-23,2021,4.67
+Kerala,Rural Road,Excellent,4,4,2018-02-10,2018,6.35
+Tamil Nadu,District Road,Fair,9,2,2019-12-25,2019,1.42
+Maharashtra,National Highway,Very Poor,16,0,2022-06-03,2022,3.03
+Maharashtra,State Highway,Fair,10,2,2018-11-30,2018,2.24
+Andhra Pradesh,State Highway,Excellent,3,4,2018-09-11,2018,7.73
+Maharashtra,Rural Road,Fair,5,2,2021-11-22,2021,4.68
+Kerala,National Highway,Poor,14,1,2019-06-21,2019,1.43
+Uttar Pradesh,National Highway,Poor,14,1,2022-01-17,2022,2.1
+Madhya Pradesh,State Highway,Poor,15,1,2020-07-19,2020,2.02
+Rajasthan,National Highway,Poor,14,1,2018-08-20,2018,2.12
+Uttar Pradesh,District Road,Good,6,3,2018-03-20,2018,1.01
+Gujarat,National Highway,Excellent,4,4,2018-07-17,2018,6.52
+Andhra Pradesh,Rural Road,Very Poor,16,0,2019-08-10,2019,9.48
+Rajasthan,District Road,Excellent,4,4,2018-08-11,2018,5.99
+Uttar Pradesh,State Highway,Poor,12,1,2018-07-24,2018,4.12
+Maharashtra,Rural Road,Fair,9,2,2019-12-15,2019,2.3
+Maharashtra,District Road,Very Poor,15,0,2020-07-05,2020,6.23
+Karnataka,State Highway,Good,7,3,2019-10-07,2019,9.51
+Rajasthan,Rural Road,Fair,9,2,2021-12-18,2021,2.53
+Gujarat,Rural Road,Fair,10,2,2021-10-18,2021,7.59
+Tamil Nadu,State Highway,Very Poor,16,0,2020-11-26,2020,4.59
+Rajasthan,District Road,Poor,12,1,2019-10-10,2019,1.41
+West Bengal,National Highway,Very Poor,18,0,2022-12-10,2022,8.54
+Rajasthan,State Highway,Fair,5,2,2022-11-19,2022,1.9
+Karnataka,State Highway,Excellent,2,4,2020-11-22,2020,2.84
+Kerala,State Highway,Good,7,3,2020-08-29,2020,4.57
+Madhya Pradesh,National Highway,Poor,15,1,2022-06-02,2022,7.43
+Karnataka,State Highway,Poor,10,1,2022-11-01,2022,1.94
+West Bengal,National Highway,Good,6,3,2019-06-25,2019,1.77
+Madhya Pradesh,State Highway,Good,3,3,2018-01-25,2018,9.25
+Andhra Pradesh,District Road,Excellent,1,4,2020-11-08,2020,5.69
+Madhya Pradesh,Rural Road,Fair,10,2,2022-04-01,2022,6.06
+Karnataka,Rural Road,Fair,6,2,2018-02-14,2018,2.89
+West Bengal,State Highway,Very Poor,19,0,2019-06-15,2019,6.44
+Rajasthan,National Highway,Very Poor,20,0,2020-06-30,2020,4.55
+West Bengal,Rural Road,Very Poor,18,0,2022-02-21,2022,9.84
+Madhya Pradesh,National Highway,Fair,5,2,2020-08-29,2020,8.47
+Madhya Pradesh,National Highway,Poor,13,1,2020-03-12,2020,6.69
+Madhya Pradesh,Rural Road,Fair,7,2,2018-03-27,2018,7.5
+Andhra Pradesh,National Highway,Poor,12,1,2021-01-05,2021,4.09
+Andhra Pradesh,State Highway,Poor,13,1,2018-12-30,2018,3.93
+Kerala,District Road,Fair,10,2,2021-08-07,2021,1.37
+Uttar Pradesh,District Road,Excellent,6,4,2019-03-19,2019,1.5
+Tamil Nadu,District Road,Poor,13,1,2018-08-01,2018,3.12
+Maharashtra,District Road,Good,6,3,2020-05-17,2020,5.64
+Karnataka,Rural Road,Poor,15,1,2019-11-28,2019,5.96
+Uttar Pradesh,Rural Road,Excellent,5,4,2018-10-03,2018,5.57
+Tamil Nadu,National Highway,Poor,14,1,2020-07-03,2020,2.16
+West Bengal,Rural Road,Good,5,3,2018-10-06,2018,5.78
+Gujarat,District Road,Fair,10,2,2020-01-20,2020,3.21
+Uttar Pradesh,Rural Road,Poor,12,1,2018-01-13,2018,8.09
+Karnataka,District Road,Fair,9,2,2021-08-17,2021,2.57
+Andhra Pradesh,State Highway,Fair,5,2,2021-11-23,2021,7.05
+Gujarat,National Highway,Good,3,3,2019-07-18,2019,9.05
+Gujarat,Rural Road,Very Poor,19,0,2020-10-03,2020,2.58
+Maharashtra,National Highway,Very Poor,16,0,2022-09-01,2022,3.33
+Tamil Nadu,Rural Road,Fair,8,2,2021-04-24,2021,6.7
+Uttar Pradesh,National Highway,Good,7,3,2020-01-09,2020,6.01
+Karnataka,State Highway,Fair,10,2,2018-12-21,2018,4.72
+Uttar Pradesh,National Highway,Good,5,3,2019-04-26,2019,4.5
+Madhya Pradesh,National Highway,Poor,14,1,2018-05-11,2018,5.12
+Madhya Pradesh,Rural Road,Poor,10,1,2019-06-24,2019,7.57
+Uttar Pradesh,District Road,Fair,9,2,2020-07-18,2020,1.72
+Uttar Pradesh,Rural Road,Fair,6,2,2022-08-30,2022,8.56
+West Bengal,State Highway,Fair,7,2,2021-06-13,2021,3.69
+Rajasthan,State Highway,Fair,5,2,2019-10-20,2019,5.73
+Tamil Nadu,State Highway,Fair,7,2,2018-12-16,2018,8.12
+Karnataka,Rural Road,Excellent,5,4,2022-04-30,2022,5.05
+Kerala,State Highway,Good,2,3,2018-12-09,2018,5.4
+Madhya Pradesh,District Road,Poor,13,1,2021-11-19,2021,5.36
+Kerala,National Highway,Good,5,3,2021-09-07,2021,7.96
+Uttar Pradesh,Rural Road,Very Poor,20,0,2019-12-10,2019,8.2
+West Bengal,Rural Road,Fair,6,2,2018-01-15,2018,4.3
+West Bengal,District Road,Fair,8,2,2022-08-23,2022,4.34
+Andhra Pradesh,Rural Road,Good,6,3,2018-08-26,2018,3.2
+Rajasthan,District Road,Poor,11,1,2020-04-04,2020,2.26
+Madhya Pradesh,Rural Road,Fair,5,2,2020-06-05,2020,6.28
+Gujarat,National Highway,Fair,5,2,2019-08-14,2019,9.97
+Uttar Pradesh,State Highway,Very Poor,20,0,2019-01-07,2019,8.3
+Rajasthan,State Highway,Good,7,3,2021-03-12,2021,4.23
+West Bengal,National Highway,Good,2,3,2019-10-02,2019,3.57
+Karnataka,Rural Road,Poor,11,1,2018-10-27,2018,2.8
+Andhra Pradesh,District Road,Very Poor,19,0,2021-01-22,2021,2.3
+Tamil Nadu,State Highway,Excellent,3,4,2022-12-14,2022,3.88
+Andhra Pradesh,District Road,Excellent,5,4,2022-01-23,2022,5.66
+Rajasthan,District Road,Poor,14,1,2020-01-19,2020,6.59
+Andhra Pradesh,Rural Road,Poor,14,1,2018-03-10,2018,6.32
+Andhra Pradesh,Rural Road,Poor,13,1,2019-02-21,2019,7.88
+Madhya Pradesh,State Highway,Very Poor,19,0,2019-01-11,2019,1.39
+Gujarat,National Highway,Fair,7,2,2021-06-05,2021,2.65
+Kerala,District Road,Fair,5,2,2018-01-22,2018,1.34
+Gujarat,State Highway,Poor,14,1,2018-02-12,2018,8.27
+Andhra Pradesh,State Highway,Poor,11,1,2020-10-24,2020,8.62
+Andhra Pradesh,State Highway,Poor,14,1,2022-05-31,2022,1.48
+West Bengal,National Highway,Poor,10,1,2019-11-17,2019,5.71
+Rajasthan,Rural Road,Very Poor,17,0,2019-04-30,2019,4.98
+West Bengal,Rural Road,Fair,7,2,2019-07-30,2019,5.2
+Uttar Pradesh,District Road,Excellent,3,4,2019-08-04,2019,1.99
+Andhra Pradesh,National Highway,Very Poor,15,0,2018-05-18,2018,8.4
+Tamil Nadu,District Road,Fair,6,2,2020-05-26,2020,4.0
+Uttar Pradesh,State Highway,Very Poor,19,0,2022-01-06,2022,6.74
+Maharashtra,Rural Road,Very Poor,15,0,2020-06-04,2020,6.85
+Madhya Pradesh,District Road,Poor,13,1,2022-08-07,2022,8.12
+Andhra Pradesh,Rural Road,Very Poor,16,0,2018-03-14,2018,6.65
+Andhra Pradesh,State Highway,Poor,10,1,2022-10-05,2022,4.47
+Uttar Pradesh,District Road,Excellent,6,4,2018-11-24,2018,9.19
+Karnataka,National Highway,Fair,8,2,2020-02-07,2020,2.2
+Karnataka,State Highway,Fair,5,2,2018-06-15,2018,4.33
+Andhra Pradesh,State Highway,Very Poor,16,0,2020-03-21,2020,6.36
+Maharashtra,District Road,Excellent,2,4,2018-08-30,2018,9.1
+Uttar Pradesh,Rural Road,Excellent,6,4,2019-07-31,2019,5.87
+Gujarat,Rural Road,Good,3,3,2021-12-30,2021,2.74
+Kerala,Rural Road,Very Poor,18,0,2020-05-02,2020,6.84
+Andhra Pradesh,District Road,Fair,5,2,2021-12-20,2021,8.31
+Karnataka,National Highway,Very Poor,16,0,2021-01-29,2021,3.01
+Kerala,State Highway,Excellent,5,4,2018-12-09,2018,2.6
+Gujarat,District Road,Excellent,3,4,2019-05-08,2019,1.21
+Gujarat,State Highway,Excellent,2,4,2021-03-10,2021,1.23
+Andhra Pradesh,Rural Road,Fair,8,2,2018-10-19,2018,9.02
+Rajasthan,Rural Road,Good,7,3,2020-10-17,2020,3.1
+Maharashtra,Rural Road,Fair,9,2,2018-05-30,2018,2.15
+Andhra Pradesh,State Highway,Very Poor,15,0,2021-07-06,2021,3.21
+Andhra Pradesh,Rural Road,Excellent,3,4,2020-06-15,2020,7.66
+Karnataka,National Highway,Very Poor,16,0,2022-01-31,2022,4.06
+Maharashtra,District Road,Poor,12,1,2020-03-30,2020,3.04
+Maharashtra,State Highway,Very Poor,18,0,2018-02-27,2018,9.02
+Rajasthan,Rural Road,Poor,10,1,2018-05-26,2018,9.91
+Rajasthan,State Highway,Fair,5,2,2018-04-23,2018,5.73
+West Bengal,Rural Road,Very Poor,18,0,2018-12-10,2018,4.45
+Madhya Pradesh,District Road,Very Poor,16,0,2021-04-09,2021,1.1
+Madhya Pradesh,National Highway,Fair,10,2,2019-04-20,2019,4.24
+Kerala,State Highway,Excellent,1,4,2018-01-31,2018,1.11
+West Bengal,Rural Road,Excellent,4,4,2020-04-25,2020,1.46
+Karnataka,District Road,Very Poor,20,0,2021-10-17,2021,6.95
+Kerala,State Highway,Excellent,4,4,2021-05-31,2021,4.61
+Gujarat,District Road,Fair,5,2,2018-01-27,2018,5.04
+Karnataka,State Highway,Very Poor,19,0,2019-10-04,2019,1.88
+Andhra Pradesh,National Highway,Fair,5,2,2019-02-06,2019,1.94
+Karnataka,Rural Road,Very Poor,17,0,2019-05-24,2019,8.96
+Madhya Pradesh,District Road,Poor,15,1,2021-12-04,2021,3.81
+Uttar Pradesh,District Road,Excellent,1,4,2021-06-13,2021,6.32
+Rajasthan,State Highway,Excellent,4,4,2018-09-11,2018,9.94
+West Bengal,State Highway,Excellent,6,4,2022-05-02,2022,8.99
+Andhra Pradesh,District Road,Fair,10,2,2022-02-14,2022,7.99
+Uttar Pradesh,National Highway,Very Poor,17,0,2020-02-17,2020,5.56
+Andhra Pradesh,State Highway,Very Poor,15,0,2022-08-18,2022,8.28
+Andhra Pradesh,State Highway,Poor,13,1,2020-05-07,2020,3.85
+Kerala,National Highway,Excellent,4,4,2020-05-21,2020,7.36
+Gujarat,District Road,Poor,10,1,2022-04-28,2022,7.79
+Madhya Pradesh,National Highway,Poor,10,1,2019-03-07,2019,2.29
+Kerala,State Highway,Excellent,1,4,2019-06-02,2019,2.78
+Karnataka,District Road,Good,2,3,2019-10-25,2019,3.49
+Madhya Pradesh,State Highway,Fair,10,2,2019-10-22,2019,3.28
+Tamil Nadu,Rural Road,Good,7,3,2021-12-19,2021,3.11
+Kerala,Rural Road,Excellent,4,4,2022-12-13,2022,7.88
+Rajasthan,National Highway,Good,2,3,2022-01-15,2022,3.9
+Rajasthan,District Road,Fair,5,2,2020-06-16,2020,9.84
+Madhya Pradesh,Rural Road,Excellent,3,4,2021-09-04,2021,4.28
+Maharashtra,District Road,Excellent,4,4,2019-11-08,2019,5.61
+Rajasthan,State Highway,Poor,12,1,2022-06-04,2022,7.12
+Madhya Pradesh,State Highway,Good,6,3,2020-12-24,2020,7.79
+Madhya Pradesh,State Highway,Excellent,1,4,2018-09-20,2018,6.42
+Karnataka,District Road,Good,7,3,2022-03-28,2022,5.62
+Rajasthan,State Highway,Fair,7,2,2018-06-20,2018,1.81
+Maharashtra,National Highway,Good,5,3,2022-03-13,2022,7.2
+Gujarat,District Road,Good,7,3,2021-04-24,2021,5.2
+Uttar Pradesh,State Highway,Poor,12,1,2022-09-16,2022,8.38
+Rajasthan,Rural Road,Poor,10,1,2022-05-21,2022,4.22
+Karnataka,District Road,Poor,11,1,2020-06-11,2020,5.19
+Maharashtra,Rural Road,Very Poor,18,0,2022-12-14,2022,8.82
+Karnataka,District Road,Very Poor,15,0,2021-06-04,2021,3.76
+Karnataka,District Road,Good,6,3,2019-07-18,2019,9.04
+West Bengal,State Highway,Poor,13,1,2022-03-22,2022,6.95
+Madhya Pradesh,National Highway,Poor,14,1,2020-04-12,2020,6.81
+Andhra Pradesh,National Highway,Good,7,3,2018-02-17,2018,9.13
+West Bengal,District Road,Very Poor,18,0,2019-03-13,2019,4.61
+Madhya Pradesh,Rural Road,Very Poor,17,0,2020-11-03,2020,5.08
+Tamil Nadu,District Road,Fair,6,2,2020-04-21,2020,4.61
+Andhra Pradesh,District Road,Fair,5,2,2018-06-21,2018,1.78
+Karnataka,Rural Road,Excellent,2,4,2022-03-23,2022,4.08
+Gujarat,State Highway,Poor,11,1,2021-06-03,2021,9.21
+Andhra Pradesh,District Road,Very Poor,16,0,2018-01-16,2018,6.73
+Andhra Pradesh,State Highway,Good,6,3,2022-11-24,2022,4.88
+Uttar Pradesh,State Highway,Excellent,1,4,2019-01-21,2019,2.92
+Andhra Pradesh,District Road,Fair,9,2,2020-01-30,2020,5.57
+Maharashtra,District Road,Excellent,1,4,2021-07-20,2021,2.43
+Andhra Pradesh,District Road,Fair,10,2,2018-07-12,2018,9.53
+Uttar Pradesh,National Highway,Good,2,3,2022-06-13,2022,2.53
+Madhya Pradesh,Rural Road,Excellent,6,4,2022-03-04,2022,8.14
+Tamil Nadu,District Road,Excellent,3,4,2019-12-30,2019,8.35
+Gujarat,Rural Road,Excellent,4,4,2021-09-01,2021,7.04
+Kerala,District Road,Excellent,2,4,2019-03-16,2019,4.35
+Madhya Pradesh,Rural Road,Good,4,3,2020-10-03,2020,4.27
+Uttar Pradesh,State Highway,Poor,15,1,2018-07-15,2018,6.73
+Gujarat,State Highway,Very Poor,16,0,2020-01-23,2020,8.97
+Tamil Nadu,State Highway,Excellent,5,4,2019-02-27,2019,6.85
+Andhra Pradesh,National Highway,Fair,9,2,2021-03-18,2021,6.41
+Kerala,District Road,Very Poor,19,0,2021-12-07,2021,8.45
+Rajasthan,District Road,Poor,11,1,2019-12-08,2019,9.59
+Gujarat,State Highway,Poor,13,1,2019-01-23,2019,2.64
+Kerala,State Highway,Very Poor,15,0,2022-06-21,2022,3.14
+Uttar Pradesh,Rural Road,Poor,13,1,2018-03-30,2018,9.81
+West Bengal,District Road,Fair,9,2,2022-07-20,2022,9.42
+Maharashtra,National Highway,Poor,14,1,2018-03-25,2018,4.26
+Madhya Pradesh,National Highway,Poor,11,1,2018-01-05,2018,6.93
+West Bengal,Rural Road,Fair,8,2,2022-12-06,2022,7.35
+Andhra Pradesh,State Highway,Fair,8,2,2018-01-01,2018,9.69
+Andhra Pradesh,District Road,Excellent,3,4,2018-11-16,2018,7.05
+Rajasthan,National Highway,Poor,15,1,2020-04-08,2020,7.0
+Uttar Pradesh,National Highway,Very Poor,17,0,2021-10-31,2021,9.98
+Tamil Nadu,District Road,Excellent,3,4,2021-09-15,2021,9.02
+Rajasthan,National Highway,Good,6,3,2019-04-09,2019,7.01
+Rajasthan,State Highway,Excellent,5,4,2018-05-15,2018,8.05
+Gujarat,Rural Road,Good,6,3,2021-10-27,2021,7.8
+Rajasthan,Rural Road,Good,3,3,2022-01-14,2022,7.98
+Kerala,District Road,Very Poor,15,0,2021-02-27,2021,6.27
+Maharashtra,State Highway,Good,5,3,2020-03-14,2020,8.64
+Uttar Pradesh,National Highway,Very Poor,15,0,2020-08-05,2020,3.84
+Kerala,State Highway,Excellent,5,4,2022-07-23,2022,5.47
+Madhya Pradesh,State Highway,Poor,15,1,2019-01-17,2019,3.93
+Tamil Nadu,National Highway,Poor,13,1,2021-11-08,2021,6.22
+Tamil Nadu,District Road,Poor,14,1,2019-11-21,2019,4.49
+Tamil Nadu,National Highway,Excellent,4,4,2020-12-02,2020,2.46
+Andhra Pradesh,State Highway,Poor,11,1,2019-04-03,2019,4.93
+Kerala,Rural Road,Good,7,3,2020-05-13,2020,5.63
+Gujarat,National Highway,Very Poor,19,0,2020-12-07,2020,9.46
+Rajasthan,District Road,Fair,6,2,2021-08-28,2021,3.78
+Uttar Pradesh,State Highway,Poor,11,1,2020-07-14,2020,9.97
+Karnataka,District Road,Very Poor,20,0,2022-10-10,2022,3.74
+Andhra Pradesh,State Highway,Good,2,3,2021-01-21,2021,4.54
+Uttar Pradesh,District Road,Very Poor,19,0,2018-05-16,2018,2.22
+Tamil Nadu,District Road,Very Poor,20,0,2020-03-25,2020,2.38
+Madhya Pradesh,Rural Road,Fair,8,2,2019-07-25,2019,1.2
+Gujarat,National Highway,Good,3,3,2021-11-21,2021,1.84
+West Bengal,National Highway,Good,5,3,2022-07-04,2022,9.33
+Uttar Pradesh,State Highway,Excellent,2,4,2021-06-20,2021,2.08
+Madhya Pradesh,State Highway,Poor,14,1,2019-09-09,2019,5.09
+Maharashtra,District Road,Excellent,6,4,2019-02-17,2019,5.67
+Kerala,Rural Road,Very Poor,18,0,2021-10-28,2021,7.92
+Gujarat,National Highway,Excellent,6,4,2022-06-06,2022,3.78
+Gujarat,National Highway,Good,5,3,2021-09-12,2021,7.37
+Gujarat,District Road,Good,6,3,2022-08-06,2022,9.45
+Uttar Pradesh,National Highway,Very Poor,17,0,2019-09-14,2019,4.96
+Madhya Pradesh,District Road,Good,6,3,2022-07-12,2022,8.6
+Gujarat,National Highway,Very Poor,16,0,2019-11-20,2019,1.84
+West Bengal,State Highway,Excellent,4,4,2022-08-19,2022,4.95
+Andhra Pradesh,National Highway,Very Poor,19,0,2020-08-31,2020,6.09
+Madhya Pradesh,District Road,Fair,5,2,2018-02-19,2018,8.18
+West Bengal,Rural Road,Good,4,3,2020-08-20,2020,5.28
+Madhya Pradesh,District Road,Very Poor,16,0,2022-12-02,2022,9.6
+Rajasthan,Rural Road,Good,7,3,2021-12-14,2021,9.38
+Maharashtra,District Road,Excellent,4,4,2021-12-07,2021,5.08
+Tamil Nadu,National Highway,Fair,8,2,2020-12-31,2020,1.54
+Rajasthan,National Highway,Good,7,3,2020-11-19,2020,1.7
+Gujarat,National Highway,Good,3,3,2019-05-15,2019,3.61
+Uttar Pradesh,State Highway,Good,7,3,2022-12-20,2022,8.81
+Tamil Nadu,District Road,Fair,7,2,2021-04-14,2021,6.3
+Tamil Nadu,District Road,Poor,12,1,2020-04-14,2020,4.9
+West Bengal,National Highway,Good,3,3,2018-05-05,2018,8.94
+Kerala,State Highway,Good,5,3,2021-07-10,2021,9.33
+Uttar Pradesh,Rural Road,Poor,14,1,2018-03-11,2018,4.62
+Kerala,Rural Road,Very Poor,17,0,2021-03-06,2021,4.89
+West Bengal,District Road,Poor,12,1,2022-03-18,2022,3.48
+Madhya Pradesh,National Highway,Poor,10,1,2020-02-05,2020,7.93
+Andhra Pradesh,Rural Road,Poor,11,1,2019-12-14,2019,7.44
+Madhya Pradesh,Rural Road,Excellent,3,4,2022-07-28,2022,5.83
+Karnataka,State Highway,Good,4,3,2022-04-12,2022,9.37
+Madhya Pradesh,State Highway,Poor,14,1,2020-04-15,2020,1.68
+Madhya Pradesh,National Highway,Good,3,3,2021-06-07,2021,2.53
+Rajasthan,National Highway,Excellent,1,4,2019-06-21,2019,6.73
+Rajasthan,National Highway,Fair,9,2,2022-05-26,2022,5.03
+Madhya Pradesh,District Road,Fair,10,2,2022-05-15,2022,1.51
+Tamil Nadu,District Road,Very Poor,16,0,2019-06-06,2019,4.19
+Karnataka,National Highway,Excellent,6,4,2022-12-08,2022,8.75
+Madhya Pradesh,Rural Road,Excellent,6,4,2018-11-23,2018,4.26
+Tamil Nadu,Rural Road,Poor,11,1,2021-09-23,2021,7.01
+Maharashtra,District Road,Good,7,3,2019-06-06,2019,3.5
+Madhya Pradesh,District Road,Excellent,5,4,2019-06-01,2019,2.77
+West Bengal,State Highway,Very Poor,17,0,2019-12-21,2019,9.89
+Andhra Pradesh,State Highway,Very Poor,15,0,2018-08-22,2018,5.38
+Gujarat,District Road,Excellent,1,4,2021-12-26,2021,4.01
+Tamil Nadu,Rural Road,Excellent,1,4,2019-01-01,2019,5.81
+Gujarat,National Highway,Fair,8,2,2021-03-11,2021,1.62
+Kerala,Rural Road,Poor,10,1,2021-07-21,2021,5.36
+Kerala,National Highway,Fair,8,2,2018-10-02,2018,5.61
+Karnataka,National Highway,Fair,6,2,2021-09-12,2021,5.84
+Uttar Pradesh,National Highway,Fair,6,2,2020-08-13,2020,4.63
+Tamil Nadu,District Road,Poor,14,1,2022-12-21,2022,8.14
+Karnataka,Rural Road,Good,7,3,2020-08-24,2020,3.83
+Rajasthan,National Highway,Excellent,5,4,2019-04-19,2019,6.8
+Karnataka,District Road,Fair,8,2,2018-01-08,2018,5.92
+Gujarat,National Highway,Good,7,3,2022-01-17,2022,2.05
+Tamil Nadu,Rural Road,Excellent,1,4,2020-09-17,2020,1.36
+West Bengal,National Highway,Fair,8,2,2022-05-22,2022,6.67
+Madhya Pradesh,State Highway,Excellent,3,4,2021-01-20,2021,8.9
+Kerala,District Road,Very Poor,15,0,2020-03-14,2020,8.69
+Uttar Pradesh,National Highway,Poor,10,1,2022-12-01,2022,8.64
+Andhra Pradesh,District Road,Good,6,3,2022-07-11,2022,5.94
+Kerala,Rural Road,Poor,12,1,2022-09-27,2022,1.97
+Rajasthan,National Highway,Fair,8,2,2022-08-13,2022,3.08
+Maharashtra,District Road,Good,6,3,2020-02-17,2020,8.55
+Kerala,State Highway,Good,2,3,2022-12-28,2022,3.68
+Maharashtra,Rural Road,Fair,7,2,2021-06-17,2021,1.4
+Uttar Pradesh,District Road,Very Poor,17,0,2020-01-03,2020,5.07
+Madhya Pradesh,Rural Road,Good,5,3,2018-08-07,2018,4.02
+Rajasthan,Rural Road,Fair,9,2,2022-09-22,2022,4.7
+Uttar Pradesh,Rural Road,Poor,11,1,2018-12-30,2018,5.59
+Kerala,State Highway,Fair,5,2,2021-07-25,2021,8.48
+Rajasthan,District Road,Good,4,3,2020-12-01,2020,7.2
+Uttar Pradesh,Rural Road,Excellent,2,4,2020-02-18,2020,1.82
+Kerala,Rural Road,Poor,11,1,2018-10-17,2018,5.53
+Gujarat,National Highway,Very Poor,18,0,2018-08-14,2018,9.99
+Karnataka,State Highway,Good,5,3,2021-02-17,2021,7.7
+Uttar Pradesh,State Highway,Very Poor,19,0,2018-09-06,2018,2.47
+Maharashtra,State Highway,Poor,15,1,2018-07-20,2018,1.8
+Gujarat,District Road,Good,6,3,2019-08-25,2019,9.58
+Madhya Pradesh,State Highway,Poor,12,1,2019-02-03,2019,3.36
+Maharashtra,National Highway,Fair,5,2,2021-02-13,2021,1.41
+West Bengal,Rural Road,Excellent,4,4,2021-05-24,2021,6.54
+Uttar Pradesh,State Highway,Good,5,3,2019-01-05,2019,9.83
+Andhra Pradesh,State Highway,Poor,12,1,2018-08-16,2018,2.22
+Karnataka,State Highway,Good,5,3,2021-10-01,2021,5.76
+Maharashtra,State Highway,Fair,8,2,2018-06-26,2018,1.32
+Rajasthan,Rural Road,Very Poor,16,0,2020-02-03,2020,7.36
+Karnataka,State Highway,Very Poor,20,0,2018-06-24,2018,5.47
+Andhra Pradesh,National Highway,Fair,9,2,2019-08-17,2019,2.06
+Maharashtra,National Highway,Good,3,3,2021-11-23,2021,2.0
+West Bengal,State Highway,Excellent,3,4,2018-03-25,2018,6.55
+Andhra Pradesh,National Highway,Excellent,4,4,2019-05-10,2019,9.43
+Tamil Nadu,State Highway,Poor,11,1,2021-02-17,2021,5.6
+Rajasthan,Rural Road,Very Poor,20,0,2021-02-27,2021,8.71
+Uttar Pradesh,Rural Road,Fair,7,2,2018-05-16,2018,2.47
+Maharashtra,District Road,Fair,10,2,2021-01-03,2021,8.82
+Madhya Pradesh,State Highway,Very Poor,18,0,2021-08-03,2021,6.99
+Gujarat,State Highway,Poor,13,1,2018-05-08,2018,3.03
+West Bengal,Rural Road,Excellent,2,4,2022-02-14,2022,1.72
+Gujarat,Rural Road,Poor,15,1,2019-09-14,2019,4.07
+Tamil Nadu,National Highway,Poor,14,1,2019-10-09,2019,1.7
+Gujarat,State Highway,Good,7,3,2020-10-02,2020,1.37
+Rajasthan,Rural Road,Good,4,3,2019-09-18,2019,8.2
+Tamil Nadu,State Highway,Excellent,6,4,2022-11-17,2022,7.95
+Karnataka,National Highway,Very Poor,16,0,2022-02-25,2022,7.34
+Kerala,National Highway,Excellent,4,4,2020-09-23,2020,5.46
+Rajasthan,State Highway,Poor,10,1,2019-08-13,2019,7.14
+Rajasthan,District Road,Poor,10,1,2020-01-05,2020,7.09
+Madhya Pradesh,State Highway,Fair,10,2,2019-09-04,2019,6.54
+Madhya Pradesh,National Highway,Good,2,3,2019-05-09,2019,2.03
+Madhya Pradesh,State Highway,Excellent,2,4,2020-08-26,2020,6.84
+Kerala,State Highway,Fair,10,2,2022-10-21,2022,8.65
+West Bengal,State Highway,Good,7,3,2022-06-15,2022,7.11
+Rajasthan,State Highway,Good,5,3,2020-06-27,2020,6.18
+Andhra Pradesh,National Highway,Fair,8,2,2021-05-17,2021,5.18
+Rajasthan,National Highway,Poor,14,1,2018-10-27,2018,1.6
+Uttar Pradesh,State Highway,Fair,9,2,2020-06-26,2020,9.25
+Karnataka,National Highway,Very Poor,17,0,2021-06-27,2021,3.3
+Karnataka,State Highway,Fair,5,2,2021-12-06,2021,7.05
+Maharashtra,District Road,Fair,7,2,2019-01-20,2019,3.46
+West Bengal,State Highway,Good,5,3,2019-06-28,2019,2.5
+Andhra Pradesh,National Highway,Fair,7,2,2020-07-09,2020,3.26
+Rajasthan,State Highway,Excellent,5,4,2021-05-27,2021,5.88
+West Bengal,State Highway,Excellent,1,4,2022-07-04,2022,3.99
+Karnataka,Rural Road,Very Poor,18,0,2018-11-24,2018,4.68
+West Bengal,Rural Road,Very Poor,16,0,2019-08-27,2019,7.33
+Maharashtra,National Highway,Excellent,3,4,2018-09-10,2018,1.57
+Kerala,State Highway,Very Poor,18,0,2020-09-11,2020,1.43
+Uttar Pradesh,District Road,Excellent,3,4,2022-08-15,2022,2.43
+Tamil Nadu,State Highway,Fair,9,2,2020-01-06,2020,1.84
+Gujarat,Rural Road,Good,4,3,2018-03-11,2018,5.28
+Uttar Pradesh,Rural Road,Fair,9,2,2019-01-11,2019,4.61
+Rajasthan,Rural Road,Fair,9,2,2021-01-10,2021,2.0
+Uttar Pradesh,District Road,Good,7,3,2019-08-12,2019,8.12
+Tamil Nadu,Rural Road,Very Poor,15,0,2019-07-18,2019,2.48
+Uttar Pradesh,Rural Road,Poor,14,1,2018-09-12,2018,8.32
+Andhra Pradesh,National Highway,Excellent,3,4,2018-11-29,2018,6.56
+Karnataka,District Road,Poor,15,1,2018-05-18,2018,2.15
+Tamil Nadu,Rural Road,Good,7,3,2020-11-07,2020,6.25
+Uttar Pradesh,Rural Road,Very Poor,16,0,2020-01-02,2020,7.16
+Tamil Nadu,Rural Road,Poor,13,1,2021-07-25,2021,9.34
+Madhya Pradesh,State Highway,Poor,10,1,2021-06-23,2021,9.46
+Uttar Pradesh,Rural Road,Poor,12,1,2022-08-17,2022,5.08
+Karnataka,Rural Road,Very Poor,16,0,2019-08-20,2019,7.01
+Gujarat,Rural Road,Excellent,5,4,2021-01-05,2021,4.24
+Karnataka,District Road,Very Poor,20,0,2019-12-29,2019,2.93
+Uttar Pradesh,District Road,Fair,6,2,2020-01-02,2020,9.64
+Uttar Pradesh,Rural Road,Poor,13,1,2021-01-31,2021,4.77
+Gujarat,State Highway,Good,3,3,2020-01-09,2020,8.38
+Madhya Pradesh,State Highway,Very Poor,20,0,2018-06-30,2018,1.43
+Tamil Nadu,Rural Road,Very Poor,19,0,2021-01-10,2021,5.38
+Uttar Pradesh,District Road,Very Poor,17,0,2022-08-03,2022,9.63
+Maharashtra,State Highway,Fair,5,2,2022-03-28,2022,3.37
+Madhya Pradesh,Rural Road,Very Poor,15,0,2019-09-23,2019,1.19
+Rajasthan,Rural Road,Poor,15,1,2022-07-08,2022,2.27
+Andhra Pradesh,National Highway,Good,3,3,2022-08-09,2022,2.83
+Andhra Pradesh,District Road,Poor,13,1,2018-10-29,2018,6.2
+Gujarat,District Road,Very Poor,17,0,2019-06-25,2019,1.49
+Kerala,National Highway,Poor,13,1,2018-10-03,2018,5.17
+Maharashtra,National Highway,Very Poor,18,0,2022-04-24,2022,1.27
+Maharashtra,District Road,Fair,10,2,2021-07-10,2021,7.47
+Rajasthan,State Highway,Poor,10,1,2018-04-10,2018,1.51
+Madhya Pradesh,District Road,Fair,10,2,2022-10-24,2022,5.74
+Madhya Pradesh,District Road,Very Poor,18,0,2020-05-08,2020,3.97
+Kerala,Rural Road,Very Poor,18,0,2021-06-26,2021,2.79
+Gujarat,National Highway,Excellent,5,4,2020-05-06,2020,1.65
+Maharashtra,National Highway,Good,7,3,2021-02-23,2021,6.52
+West Bengal,State Highway,Fair,10,2,2018-08-19,2018,6.42
+West Bengal,Rural Road,Excellent,4,4,2022-09-28,2022,3.53
+West Bengal,National Highway,Poor,12,1,2020-09-25,2020,7.17
+Kerala,National Highway,Excellent,6,4,2021-09-08,2021,5.77
+Madhya Pradesh,State Highway,Very Poor,17,0,2022-05-24,2022,5.02
+Karnataka,State Highway,Excellent,6,4,2021-01-26,2021,4.57
+Maharashtra,State Highway,Excellent,6,4,2020-07-31,2020,1.64
+Uttar Pradesh,Rural Road,Very Poor,20,0,2019-02-25,2019,9.05
+Karnataka,District Road,Poor,10,1,2020-02-26,2020,1.44
+West Bengal,Rural Road,Fair,7,2,2019-10-20,2019,5.34
+Gujarat,Rural Road,Very Poor,15,0,2020-05-10,2020,4.27
+Andhra Pradesh,State Highway,Excellent,4,4,2020-11-16,2020,1.28
+Karnataka,National Highway,Fair,9,2,2019-12-08,2019,2.41
+Madhya Pradesh,State Highway,Poor,13,1,2021-11-26,2021,6.5
+Andhra Pradesh,National Highway,Very Poor,20,0,2018-02-05,2018,3.06
+Rajasthan,National Highway,Excellent,3,4,2019-01-29,2019,6.8
+Madhya Pradesh,Rural Road,Fair,10,2,2018-05-12,2018,9.27
+Andhra Pradesh,National Highway,Poor,14,1,2022-02-25,2022,6.15
+Tamil Nadu,State Highway,Poor,12,1,2021-09-29,2021,3.15
+Uttar Pradesh,Rural Road,Poor,15,1,2020-08-09,2020,1.6
+Uttar Pradesh,District Road,Fair,8,2,2022-02-20,2022,2.32
+Maharashtra,National Highway,Very Poor,16,0,2022-11-26,2022,2.08
+Maharashtra,State Highway,Poor,15,1,2019-11-02,2019,4.91
+Rajasthan,District Road,Good,2,3,2022-01-30,2022,6.76
+Andhra Pradesh,Rural Road,Good,5,3,2022-11-30,2022,7.27
+Uttar Pradesh,District Road,Poor,12,1,2019-03-23,2019,2.36
+Rajasthan,State Highway,Poor,15,1,2019-03-02,2019,9.62
+Gujarat,District Road,Excellent,5,4,2021-02-23,2021,8.56
+Rajasthan,Rural Road,Good,4,3,2020-10-17,2020,5.4
+Uttar Pradesh,District Road,Poor,13,1,2022-03-14,2022,4.15
+Madhya Pradesh,Rural Road,Excellent,6,4,2020-05-16,2020,8.52
+Madhya Pradesh,State Highway,Excellent,3,4,2021-06-17,2021,6.49
+Gujarat,Rural Road,Fair,5,2,2018-06-04,2018,7.44
+Uttar Pradesh,District Road,Fair,10,2,2020-03-24,2020,1.16
+Rajasthan,District Road,Poor,14,1,2020-03-05,2020,8.36
+Tamil Nadu,State Highway,Very Poor,19,0,2022-07-20,2022,9.55
+Madhya Pradesh,District Road,Fair,7,2,2018-07-20,2018,6.27
+West Bengal,State Highway,Fair,10,2,2019-01-25,2019,1.35
+Madhya Pradesh,State Highway,Very Poor,17,0,2018-04-05,2018,7.08
+Rajasthan,National Highway,Fair,10,2,2019-10-26,2019,3.69
+Rajasthan,District Road,Poor,12,1,2021-09-13,2021,8.56
+Gujarat,State Highway,Very Poor,17,0,2021-02-03,2021,5.78
+Madhya Pradesh,Rural Road,Fair,9,2,2022-02-04,2022,9.22
+Karnataka,Rural Road,Fair,5,2,2019-02-06,2019,3.8
+Rajasthan,National Highway,Excellent,2,4,2020-09-10,2020,9.93
+Maharashtra,Rural Road,Very Poor,19,0,2022-02-07,2022,8.2
+Rajasthan,Rural Road,Very Poor,18,0,2022-02-10,2022,6.85
+Rajasthan,District Road,Fair,5,2,2021-09-05,2021,6.76
+West Bengal,Rural Road,Fair,6,2,2022-11-03,2022,2.29
+Karnataka,State Highway,Good,3,3,2019-03-03,2019,1.73
+Kerala,National Highway,Good,6,3,2020-10-15,2020,1.37
+Kerala,Rural Road,Excellent,3,4,2020-12-23,2020,6.39
+Tamil Nadu,District Road,Good,6,3,2021-04-19,2021,9.19
+West Bengal,Rural Road,Excellent,4,4,2021-04-14,2021,4.49
+Gujarat,National Highway,Very Poor,20,0,2018-11-21,2018,2.31
+Tamil Nadu,Rural Road,Fair,10,2,2019-08-15,2019,4.9
+Karnataka,State Highway,Very Poor,20,0,2019-05-23,2019,6.5
+Madhya Pradesh,National Highway,Excellent,4,4,2018-08-18,2018,4.96
+Karnataka,National Highway,Fair,7,2,2022-07-12,2022,9.7
+Karnataka,District Road,Good,7,3,2019-10-27,2019,1.28
+Madhya Pradesh,State Highway,Excellent,5,4,2019-12-08,2019,2.67
+Andhra Pradesh,District Road,Fair,9,2,2020-07-26,2020,9.12
+Gujarat,District Road,Poor,15,1,2022-06-01,2022,6.64
+Maharashtra,National Highway,Good,7,3,2022-11-05,2022,8.41
+Karnataka,Rural Road,Excellent,3,4,2018-11-28,2018,4.46
+West Bengal,State Highway,Fair,8,2,2021-11-15,2021,5.25
+Kerala,Rural Road,Excellent,5,4,2019-10-23,2019,2.27
+Madhya Pradesh,National Highway,Fair,10,2,2020-07-10,2020,5.41
+Andhra Pradesh,District Road,Good,5,3,2018-01-17,2018,4.8
+Gujarat,Rural Road,Fair,7,2,2018-01-04,2018,4.64
+Maharashtra,District Road,Fair,9,2,2018-04-17,2018,8.58
+Karnataka,District Road,Poor,12,1,2021-01-23,2021,1.75
+Andhra Pradesh,National Highway,Fair,10,2,2022-05-20,2022,8.74
+Uttar Pradesh,State Highway,Poor,11,1,2020-10-21,2020,8.36
+Uttar Pradesh,District Road,Fair,8,2,2022-01-01,2022,3.99
+Andhra Pradesh,National Highway,Fair,6,2,2018-03-15,2018,1.56
+Madhya Pradesh,State Highway,Very Poor,19,0,2021-05-14,2021,9.63
+Madhya Pradesh,State Highway,Fair,9,2,2021-08-19,2021,5.93
+Maharashtra,State Highway,Very Poor,16,0,2022-03-27,2022,5.44
+West Bengal,State Highway,Very Poor,20,0,2019-11-11,2019,3.0
